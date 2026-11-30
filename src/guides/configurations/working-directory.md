@@ -19,7 +19,7 @@ The Working Directory is the folder where Scrolla Wallpaper keeps:
 
 ## Select the Working Directory
 
-You select it in the [Setup Wizard](../first-launch-setup.md#working-directory), on the **Setup Working Directory** step. The list under **App-Specific Directory Options** shows the folders that your phone offers to Scrolla:
+You select it in the [Setup Wizard](../first-launch-setup.md#working-directory), on the **Choose a folder** step. The list under **App folders** shows the folders that your phone offers to Scrolla:
 
 - the app's folder on **internal storage**,
 - the app's folder on **external storage**, for example an SD card, if your phone has one.

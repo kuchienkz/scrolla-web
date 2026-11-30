@@ -88,7 +88,7 @@ The ZIP contains your local wallpaper files, so it can be big. Make sure you hav
 There are two ways:
 
 - **In the app**: tap **Import ZIP**, select the ZIP file, then confirm **Restore from Offline ZIP?**.
-- **On a new installation**: in the Setup Wizard, on the Working Directory step, tap **Select ZIP Backup File**. See [First Launch Setup](first-launch-setup.md#restore-from-backup-optional). This way does not restore Custom Repositories.
+- **On a new installation**: in the Setup Wizard, on the **Choose a folder** step, tap **Choose a ZIP backup**. See [First Launch Setup](first-launch-setup.md#restore-from-backup-optional). This way does not restore Custom Repositories.
 
 The app unpacks the wallpaper files and restores your playlists, tasks and settings.
 

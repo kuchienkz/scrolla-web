@@ -11,11 +11,9 @@ tag:
 
 # Managing Your Wallpaper Library
 
-Open your library from **Resources** > **WALLPAPERS**.
+Open your library from **Resources** > **Wallpapers**.
 
-::: details 🖼️ Screenshot placeholder: `library/01-wallpaper-library.png`
-The Wallpapers page with the search bar, filters and a grid of wallpapers.
-:::
+![The Wallpapers page with the search bar, filters and a grid of wallpapers](/assets/images/guides/library/01-wallpaper-library.png)
 
 ## Local, cloud and custom wallpapers
 
