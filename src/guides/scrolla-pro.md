@@ -80,7 +80,7 @@ New phone or reinstalled app? Sign in with the same account. Pro comes back on i
 
 ## No ads until midnight
 
-Not ready for Pro? Tap **Watch ad: no ads until midnight** (under the banner, or on the Pro page) and watch one short ad to the end. The app then shows no ads until midnight on your phone. It works without signing in, once a day.
+Not ready for Pro? Tap **Watch an ad: no ads until midnight** (under the banner, or on the Pro page) and watch one short ad to the end. The app then shows no ads until midnight on your phone. It works without signing in, once a day.
 
 If you close the ad before the end, there is no reward.
 

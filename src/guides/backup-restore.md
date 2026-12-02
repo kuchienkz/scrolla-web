@@ -13,16 +13,17 @@ tag:
 
 Make a backup before you uninstall the app, reset your phone or move to a new phone.
 
-Go to **Settings** > **Cloud & Storage** > **Backup & Restore**. There are two kinds of backup:
+Go to **Settings** > **Cloud and storage** > **Backup and restore**. There are two kinds of backup:
 
 | | Cloud backup | Offline backup (ZIP) |
 |---|---|---|
 | **Where** | Your connected Google Drive | A ZIP file on your device |
-| **Local wallpapers** | Those used by playlists are uploaded to the drive | Included, with their files |
+| **Wallpapers on this phone** | Those used by playlists are uploaded to the drive | Included, with their files |
 | **Subscribed cloud wallpapers** | As links; they download again from their drive | As links; they download again from their drive |
-| **Playlists, tasks, settings, scenes, themes** | Included | Included |
+| **Playlists, tasks, alarms, settings, scenes, themes** | Included | Included |
+| **Avatars, sounds, shimeji, cut-ins** | Included, with their files | Included, with their files |
 | **Size** | Small | Can be very big |
-| **Automatic** | Yes, with **Auto Cloud Sync** | No |
+| **Automatic** | Yes, with **Keep the backup up to date** | No |
 
 ::: details 🖼️ Screenshot placeholder: `backup/01-backup-restore-page.png`
 The Backup & Restore page with the Cloud and Offline (ZIP) sections.
@@ -32,8 +33,11 @@ The Backup & Restore page with the Cloud and Offline (ZIP) sections.
 
 - Your playlists (with their folders and in-playlist changes), tasks, profiles and settings.
 - Your [scenes](scenes.md), custom [themes](themes.md) and [Custom Repositories](custom-repositories.md) (without their keys).
-- **Local wallpapers**: the files, tags, settings and wallpaper scene.
+- **Wallpapers on this phone**: the files, tags, settings and wallpaper scene.
 - Your [avatar](avatars.md) models and motions that you imported, your motion sets, and the settings of the **Try motions** page.
+- Your [alarms](alarms.md) with their looks, and your imported sounds.
+- Your [shimeji](shimeji.md) and [cut-ins](cut-ins.md), with their images and sounds.
+- The pictures of your custom [themes](themes.md).
 - **Subscribed wallpapers**: only a link to the cloud file. When you restore, they download again from their drive.
 
 Not in a backup:
@@ -45,9 +49,9 @@ Not in a backup:
 
 ## Backup options
 
-When you tap **Backup to Cloud** or **Export ZIP**, the app asks what to include:
+When you tap **Back up to Cloud** or **Save ZIP**, the app asks what to include:
 
-- **Local wallpapers**: in a ZIP, their media, settings and scene. In a cloud backup, the ones that playlists use are uploaded to the drive.
+- **Wallpapers on this phone**: in a ZIP, their media, settings and scene. In a cloud backup, the ones that playlists use are uploaded to the drive.
 - **Subscribed wallpapers**: links only. They download again from their drive.
 
 Tap **Back up** to start.
@@ -58,14 +62,14 @@ You need a connected, writable Google Drive. If you have none, tap **Connect**. 
 
 ### Back up
 
-1. Under **Cloud Backup & Restore**, select the **Target Cloud Drive**.
-2. Tap **Backup to Cloud**, select the options, then tap **Back up**.
+1. Under **Cloud backup**, select the library under **Back up to**.
+2. Tap **Back up to Cloud**, select the options, then tap **Back up**.
 
-To keep the cloud backup up to date automatically, turn on **Auto Cloud Sync**.
+To keep the cloud backup up to date automatically, turn on **Keep the backup up to date**.
 
 ### Restore
 
-1. Select the **Target Cloud Drive**. The page shows **Cloud backup found** and the date of the last backup.
+1. Select the library under **Back up to**. The page shows **Backup found** and the date of the last backup.
 2. Tap **Restore**, then confirm.
 
 The app restores your playlists, tasks and settings. Subscribed wallpapers come back as subscriptions and download when they are used.
@@ -74,7 +78,7 @@ The app restores your playlists, tasks and settings. Subscribed wallpapers come 
 
 ### Back up
 
-1. Under **Offline Backup & Restore (ZIP)**, tap **Export ZIP**.
+1. Under **ZIP backup**, tap **Save ZIP**.
 2. Select the options, then tap **Back up**.
 3. Wait until the app shows **Backup completed successfully!**
 4. Copy the ZIP file to a safe place, for example your computer or cloud storage.
@@ -87,24 +91,24 @@ The ZIP contains your local wallpaper files, so it can be big. Make sure you hav
 
 There are two ways:
 
-- **In the app**: tap **Import ZIP**, select the ZIP file, then confirm **Restore from Offline ZIP?**.
-- **On a new installation**: in the Setup Wizard, on the Working Directory step, tap **Select ZIP Backup File**. See [First Launch Setup](first-launch-setup.md#restore-from-backup-optional). This way does not restore Custom Repositories.
+- **In the app**: tap **Restore ZIP**, select the ZIP file, then confirm **Restore from a ZIP backup?**.
+- **On a new installation**: in Setup, on the working directory step, tap **Choose a ZIP backup**. See [First Launch Setup](first-launch-setup.md#restore-from-backup-optional). This way does not restore Custom Repositories.
 
 The app unpacks the wallpaper files and restores your playlists, tasks and settings.
 
 ## Drives that are not connected
 
-A backup can link to cloud wallpapers from more than one Google Drive. If one of those drives is not connected when you restore, the app warns **Some cloud drives are not connected** and lists them. Their wallpapers, and the playlist entries that use them, are skipped.
+A backup can link to cloud wallpapers from more than one Google Drive. If one of those drives is not connected when you restore, the app warns **Some Cloud libraries aren't connected** and lists them. Their wallpapers, and the playlist entries that use them, are skipped.
 
-- Tap **Cancel**, connect the drives in [Cloud Storage Manager](cloud-storage.md#connect-google-drive), then restore again.
+- Tap **Cancel**, connect the drives in [Libraries and sources](cloud-storage.md#connect-google-drive), then restore again.
 - Or tap **Restore anyway** to restore everything else.
 
 ## Move to a new phone
 
 1. On the old phone, make an **offline ZIP backup** and copy the file to the new phone.
 2. Install Scrolla Wallpaper on the new phone.
-3. In the Setup Wizard, select the ZIP file on the Working Directory step.
-4. Finish the wizard.
+3. In Setup, select the ZIP file on the working directory step.
+4. Finish Setup.
 5. Set the live wallpaper again. See [Quick Start](quick-start.md#step-4-set-scrolla-wallpaper-as-your-live-wallpaper).
 
-If all your wallpapers are in your Google Drive, you can use a **cloud backup** instead: connect the same Drive on the new phone, then restore.
+If all your wallpapers are in your Google Drive, you can use a **cloud backup** instead: connect the same Drive on the new phone, then restore. A cloud backup also brings your avatars, sounds, shimeji, cut-ins and theme pictures. Each file is uploaded once, encrypted, and only when the drive does not have it yet.

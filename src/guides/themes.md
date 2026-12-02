@@ -13,7 +13,7 @@ tag:
 
 A theme sets the colors of the app, and can put a picture behind its pages. Each [profile](profiles.md) has its own theme, so you always see which profile you are editing.
 
-Go to **Settings** > **Appearance & Content** > **Theme**.
+Go to **Settings** > **Appearance and content** > **Theme**.
 
 ::: details 🖼️ Screenshot placeholder: `themes/01-theme-list.png`
 The Theme page with built-in and custom themes, and the "Follow system dark mode" switch.
@@ -62,7 +62,7 @@ With a picture, set **Blur**, **Dim** and **Panel opacity**. The app dims the pi
 Each color group is **From seed** or **Custom**. For a custom color you can also pick the **Text and icon color**, or keep **Automatic (always readable)**.
 
 ::: tip Always readable
-The app checks every text color against its background. If a color you picked is hard to read, the app adjusts it a little and says **adjusted for readability**.
+The app checks every text color against its background. If a color you picked is hard to read, the app adjusts it a little and says **adjusted to stay readable**.
 :::
 
 Tap **Save** when you are done.

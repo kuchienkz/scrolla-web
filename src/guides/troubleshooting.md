@@ -13,28 +13,28 @@ tag:
 
 ## The wallpaper does not change or does not move
 
-1. Go to **Settings** > **Engine Control**. Check that it shows **Service Running**. If not, tap **Set Wallpaper**.
+1. Go to **Settings** > **Live wallpaper**. Check that it shows **Running**. If not, tap **Set**.
 2. Check that at least one playlist is **on** (switch on the playlist card) and has wallpapers.
-3. Check that you are looking at the right [profile](profiles.md). The Playlists tab title shows the profile you are editing.
-4. Tap **Restart Engine**.
-5. Open **Settings** > **Advanced** > **Wallpaper Engine Logs** and look for errors.
+3. Check that you are looking at the right [profile](profiles.md). The Playlists page title shows the profile you are editing.
+4. Tap **Restart live wallpaper**.
+5. Open **Settings** > **Advanced** > **Live wallpaper log** and look for errors.
 
 ## The wallpaper does not switch
 
 - Check that automatic switching is not paused on the [Home Screen Widget](home-screen-widget.md).
-- Check the **Periodic Switch Interval** of the playlist. `0` turns it off. See [Playlists](playlists.md#playlist-settings).
+- Check the **Switch every** of the playlist. `0` turns it off. See [Playlists](playlists.md#playlist-settings).
 
 ## The wallpaper does not scroll
 
-- With **CONTAIN** screen fit, the full image is already visible, so there is nothing to scroll. Use **COVER**.
+- With **Fit inside** screen fit, the full image is already visible, so there is nothing to scroll. Use **Fill**.
 - If the image has the same shape as your screen, there is nothing to scroll. Use a wider or taller image, or use **Zoom** in [Pre-Transform](wallpaper-settings.md#pre-transform).
 - Check the Loop animation type. **Static** does not move. Use **Single Axis Scroll**.
-- Check the switch timing. With **Max Cycle** or **Fixed Duration**, the wallpaper switches after its cycles. See [Animations](animations.md#single-axis-scroll-settings).
+- Check the switch timing. With **Number of cycles** or **Fixed duration**, the wallpaper switches after its cycles. See [Animations](animations.md#single-axis-scroll-settings).
 - Check that the scroll animation is not paused on the [Home Screen Widget](home-screen-widget.md).
 
 ## The scroll is too fast or too slow
 
-Change **Moving Speed (Pixels/s)** in the Loop animation. See [Animations](animations.md#single-axis-scroll-settings).
+Change **Speed (pixels per second)** in the Loop animation. See [Animations](animations.md#single-axis-scroll-settings).
 
 ## The wallpaper is cut off, too big or in the wrong place
 
@@ -44,40 +44,40 @@ Use [Pre-Transform](wallpaper-settings.md#pre-transform) to zoom, move or rotate
 
 Some phones stop live wallpapers after a restart, or stop apps in the background to save battery.
 
-- Set Scrolla again with **Settings** > **Engine Control** > **Set Wallpaper**.
+- Set Scrolla again with **Settings** > **Live wallpaper** > **Set**.
 - In your phone's settings, turn off battery optimization for Scrolla Wallpaper. The name of this setting is different on each phone brand.
 
 ## Tasks do not run, or run late
 
-1. Open **Tasks** > **Execution Logs**. Check if the trigger fired, and which precondition stopped the task.
-2. Allow **Alarms & Reminders** in **Settings** > **Privacy & Permissions** > **Permissions Manager**.
-3. Check that the task is **Enabled** and its **Usage Count** is not used up.
+1. Open **Tasks** > **Task history**. Check if the trigger fired, and which precondition stopped the task.
+2. Allow **Alarms and reminders** in **Settings** > **Privacy and permissions** > **Permissions**.
+3. Check that the task is **Enabled** and its **Runs (0 = no limit)** is not used up.
 4. Turn off battery optimization for Scrolla Wallpaper.
 
 ## Wi-Fi tasks do not work
 
-- Allow **Location Access (Precise)** in **Permissions Manager**.
+- Allow **Precise location** in **Permissions**.
 - Turn on **Location (GPS)** in your Quick Settings. Android needs it to read the Wi-Fi name.
-- Check the Wi-Fi name in **Settings** > **Engine Control**. Use exactly that name in the task.
+- Check the Wi-Fi name in **Settings** > **Live wallpaper**. Use exactly that name in the task.
 
 ## The lock screen shows the same wallpaper as the home screen
 
-- Turn on a Lock Screen profile in **Configure Profiles**. See [Profiles](profiles.md#use-a-different-wallpaper-on-the-lock-screen).
+- Turn on a Lock Screen profile in **Manage profiles**. See [Profiles](profiles.md#use-a-different-wallpaper-on-the-lock-screen).
 - Set the live wallpaper for **Home screen and lock screen**.
 - Some phones do not allow live wallpapers on the lock screen.
 
 ## The phone gets warm or the battery drains fast
 
-- Lower **Frame Rate Limit** to **30 FPS — Balanced** or **15 FPS — Battery saver**.
-- Turn off **Enable Video Preloading**.
-- Lower **Preload Next Wallpapers**.
+- Lower **Frame rate limit** to **30 FPS · Balanced** or **15 FPS · Battery saver**.
+- Turn off **Preload videos**.
+- Lower **Preload next wallpapers**.
 - Use images instead of videos, or use the **Static** loop for very big images.
-- Turn off **Show Debug Info**.
+- Turn off **Show debug info**.
 
 ## The audio visualizer does not move
 
 - Open the visualizer's **Audio** panel in the [Scene Editor](scenes.md#audio-visualizer). It shows whether the visualizer can hear your music.
-- If it says there is no audio access, tap **Allow**, or allow **Microphone Access** in **Settings** > **Privacy & Permissions** > **Permissions Manager**.
+- If it says there is no audio access, tap **Allow**, or allow **Microphone** in **Settings** > **Privacy and permissions** > **Permissions**.
 - The bars stay hidden until music plays. Turn on **Test signal** to check the look without music.
 - Some phones give no sound levels for some outputs. Set **When audio cannot be read** to **Simulated motion** to show a generic rhythm instead.
 
@@ -92,36 +92,48 @@ Video sound is off by default. Turn on **Audio** > **Enabled** in the wallpaper'
 
 ## Some wallpapers are blurred or hidden
 
-They have the **NSFW** tag. Change **Settings** > **Appearance & Content** > **NSFW Content Visibility**. See [Content Safety Tag](../legals/content-safety-tag.md).
+They have the **NSFW** tag. Change **Settings** > **Appearance and content** > **Sensitive content**. See [Content Safety Tag](../legals/content-safety-tag.md).
 
 ## Cloud wallpapers do not download
 
-- Check your network. If **Cloud Transfer Network** is **Wi-Fi Only**, transfers wait for Wi-Fi.
-- Open **Cloud Storage Manager**. If the drive shows **Auth Required** or **Saved Credential Invalid**, tap **Refresh Auth**.
-- Open **Transfer & Migration History** > **Transfer Log** to see failed transfers.
+- Check your network. If **Network for transfers** is **Wi-Fi only**, transfers wait for Wi-Fi.
+- Open **Libraries and sources**. If the drive shows **Sign-in needed** or **Sign-in expired**, tap **Sign in again**.
+- Open **Transfer history** > **Log** to see failed transfers.
+
+## An alarm does not ring, or rings late
+
+Alarms need notifications, **Alarms and reminders** and, for the alarm screen, full screen notifications. Open the Alarms page: a card at the top lists what is missing. See [Alarms](alarms.md#troubleshooting).
+
+## Shimeji or cut-ins do not show over my apps
+
+1. Allow Scrolla over other apps when Android asks.
+2. Let Scrolla run in the background: tap **Open settings** on the **Keep shimeji running** card.
+3. On OPPO, realme, OnePlus, Xiaomi, Redmi, POCO, vivo and iQOO phones, turn on the phone's own floating windows switch. See [Shimeji](shimeji.md#if-shimeji-don-t-show-over-apps).
+4. Cut-ins on events play only while Scrolla is your live wallpaper, and only while **Play cut-ins** is on. See [Cut-ins](cut-ins.md#when-cut-ins-play).
 
 ## I need more free storage
 
-- Lower **Cloud Cache Persistence Limit** in **Settings** > **Cloud & Storage**.
-- Set **Background Cache Eviction** to a small number of days.
-- Use **Clear Caches** on wallpapers you do not use often.
-- Move wallpapers to the cloud with **Migrate to Cloud**, then **Unsubscribe** the ones you do not need offline.
+- Open the **Storage** card on the **Resources** tab to see what takes up space. Tap **Clear** next to **Temporary files**.
+- Lower **Cache size limit** in **Settings** > **Cloud and storage**.
+- Set **Clean up the cache** to a small number of days.
+- Use **Clear cache** on wallpapers you do not use often.
+- Move wallpapers to the cloud with **Move to Cloud**, then **Remove from phone** the ones you do not need offline.
 
 ## Report a bug
 
 This app is still in development. When you are signed in, send a report in the app:
 
-1. Open your **User Profile** (tap your picture at the top of **Settings**).
-2. Under **Support**, tap **Bug Reports**, then **Report a Bug**.
+1. Open your **Account** (tap your picture at the top of **Settings**).
+2. Under **Support**, tap **Bug reports**, then **Report a Bug**.
 3. Enter a **Title** and a **Description**. Keep **Include app and device details** on.
 4. Tap **Send Report**.
 
-**Bug Reports** lists your reports with their status: **Open**, **In Progress**, **Resolved**, **Won't Fix** or **Withdrawn**. Tap a report to see the developer's reply. You can have one active report at a time. To send a new one before it closes, open it and tap **Withdraw Report**.
+**Bug reports** lists your reports with their status: **Open**, **In progress**, **Resolved**, **Won't Fix** or **Withdrawn**. Tap a report to see the developer's reply. You can have one active report at a time. To send a new one before it closes, open it and tap **Withdraw Report**.
 
 Without an account, email the developer with:
 
 1. **Steps to reproduce**: what you did, step by step, before the problem happened. This is the most important part.
 2. **Phone model** and **Android version** (required).
-3. **App version**: see **Settings** > **Advanced** > **App Version**.
+3. **App version**: see **Settings** > **Advanced** > **App version**.
 4. Your launcher or custom ROM, if you use one.
-5. Optional: screenshots, and logs from **Wallpaper Engine Logs** or **Execution Logs**. If the developer asks for it, use **Export Database** in **Settings** > **Advanced**.
+5. Optional: screenshots, and logs from **Live wallpaper log** or **Task history**. If the developer asks for it, use **Export database** in **Settings** > **Advanced**.

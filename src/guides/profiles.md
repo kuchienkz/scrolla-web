@@ -11,7 +11,7 @@ tag:
 
 # Profiles (Home & Lock Screen)
 
-A profile is a separate set of playlists, tasks and folders, with its own [scene](scenes.md) and app [theme](themes.md). Use profiles to show different wallpapers on your **Home Screen** and your **Lock Screen**, or to keep several setups that you can switch between.
+A profile is a separate set of playlists, tasks and folders, with its own [scene](scenes.md) and app [theme](themes.md). Use profiles to show different wallpapers on your **Home screen** and your **Lock screen**, or to keep several setups that you can switch between.
 
 ## Default profiles
 
@@ -30,40 +30,40 @@ To show Scrolla on the lock screen at all, select **Home screen and lock screen*
 
 ## Which profile am I editing?
 
-The **Playlists** tab title shows the name of the profile you are editing. Playlists, tasks and folders that you create belong to this profile.
+The **Playlists** page title shows the name of the profile you are editing. Playlists, tasks and folders that you create belong to this profile.
 
 To edit another profile:
 
 1. Tap **Profile** in the bottom bar.
 2. Tap a profile in the list. It is now marked **Active**.
 
-The app color theme changes to the theme of the profile, so you can see which profile you are in. Change a profile's theme in **Settings** > **Appearance & Content** > **Theme**. See [App Themes](themes.md).
+The app color theme changes to the theme of the profile, so you can see which profile you are in. Change a profile's theme in **Settings** > **Appearance and content** > **Theme**. See [App Themes](themes.md).
 
 ::: details 🖼️ Screenshot placeholder: `profiles/01-profile-panel.png`
 The profile panel with Home Screen and Lock Screen sections, one profile marked Active.
 :::
 
 ::: tip
-Selecting a profile in the panel only changes what you **edit**: its playlists, tasks, folders, [scene](scenes.md) and theme. To change which profile **plays** on a screen, turn it on in **Configure Profiles**.
+Selecting a profile in the panel only changes what you **edit**: its playlists, tasks, folders, [scene](scenes.md) and theme. To change which profile **plays** on a screen, turn it on in **Manage profiles**.
 :::
 
 ## Use a different wallpaper on the lock screen
 
-1. Tap **Profile** in the bottom bar, then tap **Configure Profiles**.
-2. Under **Lock Screen Profiles**, turn on the switch of the **Locked** profile.
+1. Tap **Profile** in the bottom bar, then tap **Manage profiles**.
+2. Under **Lock screen profiles**, turn on the switch of the **Locked** profile.
 3. Go back. Open the profile panel and tap **Locked** to edit it.
-4. On the **Playlists** tab, create a playlist, add wallpapers and turn it on.
+4. On the **Playlists** page, create a playlist, add wallpapers and turn it on.
 5. Set the live wallpaper for **Home screen and lock screen** if you did not do it before.
 
 ## Configure Profiles
 
-Open it from the profile panel: **Configure Profiles**. It lists **Home Screen Profiles** and **Lock Screen Profiles**.
+Open it from the profile panel: **Manage profiles**. It lists **Home screen profiles** and **Lock screen profiles**.
 
 ### Create a profile
 
-1. Tap **Create Profile**.
-2. Enter a **Profile Name**.
-3. Select the **Location**: **Home Screen** or **Lock Screen**.
+1. Tap **New profile**.
+2. Enter a **Profile name**.
+3. Select the **Location**: **Home screen** or **Lock screen**.
 4. Select a **Theme**.
 5. Tap **Create**.
 
@@ -76,11 +76,11 @@ Use the switch next to the profile. Only **one profile per screen** can be on. W
 - Tap the **edit** (pencil) icon to change the name and theme.
 - Tap the red **delete** icon to delete the profile.
 
-Profiles marked **Default Profile** have no delete icon. You cannot delete them.
+Profiles marked **Default profile** have no delete icon. You cannot delete them.
 
 ### Use Shared Resources
 
-**Use Shared Resources** lets a profile also show playlists, tasks and folders that are assigned to **All Profiles (Shared)**. Turn it off if you want this profile to show only its own items.
+**Use shared items** lets a profile also show playlists, tasks and folders that are assigned to **All profiles (shared)**. Turn it off if you want this profile to show only its own items.
 
 ::: details 🖼️ Screenshot placeholder: `profiles/02-configure-profiles.png`
 The Configure Profiles page with the profile switches.
@@ -88,11 +88,11 @@ The Configure Profiles page with the profile switches.
 
 ## Assign playlists and tasks to a profile
 
-- **One playlist**: open it, go to **Settings**, and change **Assigned Profile**.
-- **Many playlists or tasks**: long-press to select them, then tap **Bulk Actions** > **Set Profile**.
+- **One playlist**: open it, go to **Settings**, and change **Profile**.
+- **Many playlists or tasks**: long-press to select them, then tap **More actions** > **Set profile**.
 
-Select **All Profiles (Shared)** to show the item in every profile that uses shared resources. Shared items show a **Shared** label.
+Select **All profiles (shared)** to show the item in every profile that uses shared resources. Shared items show a **Shared** label.
 
 ## Switch profiles automatically
 
-Use [Tasks](tasks.md) with the **Active Profile** condition, and the **Activate Lockscreen Playlist** action, to automate your lock screen.
+Use [Tasks](tasks.md) with the **Active profile** condition, and the **Activate lock screen playlist** action, to automate your lock screen.

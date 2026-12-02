@@ -37,6 +37,14 @@ Use a different setup on your home screen and your lock screen. [Learn more](gui
 
 Change wallpapers or switch playlists automatically, based on time, day, Wi-Fi network, battery and more. [Learn more](guides/tasks.md)
 
+**ALARMS**
+
+Wake up to your wallpaper or a scene, with your own sound. Stop it with a math problem, a shake or a typed phrase. [Learn more](guides/alarms.md)
+
+**SHIMEJI AND CUT-INS**
+
+Little characters walk over your apps, and short bursts of art and sound play on new messages, the charger and other events. [Learn more about shimeji](guides/shimeji.md) or [cut-ins](guides/cut-ins.md)
+
 **HOME SCREEN WIDGET**
 
 Skip to the next wallpaper, pause switching or the animation, and save the current wallpaper, right from your home screen or Quick Settings. [Learn more](guides/home-screen-widget.md)

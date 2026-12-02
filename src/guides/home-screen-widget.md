@@ -44,23 +44,33 @@ On a phone with a mouse or stylus, hold the pointer over a button to see its nam
 
 ## Change the widget's look
 
-Go to **Settings** > **Appearance & Content** > **Home Screen Widget**:
+Go to **Settings** > **Appearance and content** > **Home screen widget**:
 
 | Setting | What it does |
 |---|---|
 | **Background opacity** / **Background color** | The widget background. |
 | **Text opacity** / **Text color** | The text and the buttons. |
 | **Reset colors and opacity** | Back to the default look. |
-| **Show Wallpaper Tags** | Shows tags of the current wallpaper below the buttons. The widget must be at least about 150 dp tall. |
+| **Show wallpaper tags** | Shows tags of the current wallpaper below the buttons. The widget must be at least about 150 dp tall. |
 | **Tags per category** | How many tags of each category to show. |
 | **Tag categories** | Which [tag categories](tags-and-datasets.md) to show. Drag them to set the order. Select at least one. |
 
 The tags slide up every few seconds, one category at a time.
 
-## Quick Settings tile
+## Quick Settings tiles
+
+Scrolla has three Quick Settings tiles:
+
+| Tile | Tap it to |
+|---|---|
+| **Next wallpaper** | Switch to the next wallpaper. |
+| **Shimeji** | Show or hide your [shimeji](shimeji.md). |
+| **Cut-ins** | Turn [cut-ins](cut-ins.md) on or off. |
+
+To add a tile:
 
 1. Swipe down twice from the top of the screen to open Quick Settings.
 2. Tap the **edit** (pencil) button.
-3. Drag the **Next wallpaper** tile into your tiles.
+3. Drag the tile into your tiles.
 
-Tap the tile to switch to the next wallpaper.
+On Android 13 and newer, you can also tap **Add tile** in Shimeji settings or Cut-in settings.

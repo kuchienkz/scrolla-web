@@ -1,7 +1,7 @@
 ---
 icon: clock
 order: 13
-date: 2026-10-23
+date: 2026-12-02
 category:
   - Guides
 tag:
@@ -13,8 +13,8 @@ tag:
 
 A task changes your wallpaper setup automatically. Each task has three parts:
 
-1. **Triggers**: **when** the task runs. For example, every day at 07:00, or when you connect to your home Wi-Fi.
-2. **Preconditions (Guards)**: extra checks. The task runs only if they are all true. For example, only if the phone is charging.
+1. **Triggers**: **when** the task runs. For example, every day at 07:00, when you connect to your home Wi-Fi, or when you plug in the charger.
+2. **Conditions**: extra checks. The task runs only if they are all true. For example, only if the phone is charging.
 3. **Actions**: **what** the task does. For example, turn on the "Night" playlist.
 
 ::: tip Example
@@ -22,44 +22,53 @@ A task changes your wallpaper setup automatically. Each task has three parts:
 :::
 
 ::: warning Permissions
-For exact times, allow **Alarms & Reminders**. For Wi-Fi names, allow **Location Access (Precise)** and turn on Location (GPS). See **Settings** > **Privacy & Permissions** > **Permissions Manager**.
+For exact times, allow **Alarms and reminders**. For Wi-Fi names, allow **Precise location** and turn on Location (GPS). For notification triggers, allow notification access. See **Settings** > **Privacy and permissions** > **Permissions**.
 :::
 
 ## Create a task
 
-1. Tap **Tasks** in the bottom bar.
-2. Tap **New Task**.
-3. Fill in **Basic Info** (see below).
-4. Tap **Add Trigger** and set at least one trigger.
-5. Optional: tap **Add Precondition** to add checks.
-6. Tap **Add Action** and set at least one action.
+1. On the **Home** tab, tap **Tasks**.
+2. Tap **New task**.
+3. Fill in **Basics** (see below).
+4. Tap **Add trigger** and set at least one trigger.
+5. Optional: tap **Add condition** to add checks.
+6. Tap **Add action** and set at least one action.
 7. Tap **Save**.
 
-The app checks the task before it saves. For example, it shows **No Actions Defined** if you forgot the action, or **Missing Playlist** if an action has no playlist.
+The app checks the task before it saves. For example, it shows **No actions** if you forgot the action, or asks you to choose a playlist if an action has none.
 
 ::: details 🖼️ Screenshot placeholder: `tasks/01-create-task.png`
-The Create Task page with Basic Info, Triggers, Preconditions and Actions sections.
+The New task page with the Basics, Triggers, Conditions and Actions sections.
 :::
 
-## Basic Info
+## Basics
 
 | Setting | What it does |
 |---|---|
-| **Task Name / Summary** | A name with at least 2 characters. Each name must be unique. |
-| **Folder** | Put the task in a folder, or in **Root**. |
-| **Assigned Profile** | The [profile](profiles.md) the task belongs to, or **All Profiles (Shared)**. |
+| **Name** | A name with at least 2 characters. Each name must be unique. |
+| **Folder** | Put the task in a folder, or in **No folder**. |
+| **Profile** | The [profile](profiles.md) the task belongs to, or **All profiles**. |
 | **Enabled** | Turn the task on or off. |
-| **Recurring** | The task can run again and again. |
-| **Usage Count (0 = unlimited)** | Run the task only this many times. `0` means no limit. |
+| **Repeats** | The task runs again each time it triggers. |
+| **Runs (0 = no limit)** | Run the task only this many times. `0` means no limit. |
 
 ## Triggers
 
-### Cron (time) trigger
+| Trigger | Runs the task |
+|---|---|
+| **Schedule** | At set times. |
+| **Network** | When your network changes. |
+| **Low battery** | When the battery drops to a level. |
+| **Charger** | When you plug in or unplug the charger. |
+| **Alarm** | When an [alarm](alarms.md) stops or snoozes. |
+| **Notification** | When an app posts a notification. |
+
+### Schedule
 
 Runs the task at set times. Use the helper tabs:
 
-- **Weekly**: select **Everyday** or **Select Days**, then set the **Time of Day**.
-- **Monthly**: select **Days of Month**, then set the time.
+- **Weekly**: choose **Every day** or **Choose days**, then set the **Time**.
+- **Monthly**: choose the **Days of the month**, then set the time.
 - **Manual**: write a cron expression yourself.
 
 In **Manual** mode, the format is:
@@ -68,77 +77,118 @@ In **Manual** mode, the format is:
 second  minute  hour  day-of-month  month  day-of-week  year
 ```
 
-Tap **Validate & Apply** to check the expression. If you are not sure, use the **Weekly** or **Monthly** helper and look at the expression it makes.
+Tap **Check and apply** to check the expression. If you are not sure, use the **Weekly** or **Monthly** helper and look at the expression it makes.
 
-::: details 🖼️ Screenshot placeholder: `tasks/02-cron-weekly.png`
-The Cron editor on the Weekly tab with some days and a time selected.
+::: details Advanced cron forms
+These forms work in **Manual** mode. Each one must fill the whole field.
+
+| Field | Form | Means |
+|---|---|---|
+| Day of week | `1#1` | The first Monday of the month (`n#k`: weekday `n`, `k`-th time, 1 to 5). |
+| Day of week | `5L` | The last Friday of the month. |
+| Day of month | `L` | The last day of the month. |
+| Day of month | `L-2` | Two days before the last day of the month. |
+
+Day-of-week numbers count Monday as 1 and Sunday as 7. If the task card shows **No next run**, the expression has a form that Scrolla can't run.
 :::
 
-### Network trigger
+::: details 🖼️ Screenshot placeholder: `tasks/02-cron-weekly.png`
+The schedule editor on the Weekly tab with some days and a time selected.
+:::
+
+### Network
 
 Runs the task when your network changes.
 
 | Setting | Options |
 |---|---|
-| **Network Type** | **Any**, **WiFi** or **Mobile Data**. |
-| **WiFi Name (SSID)** | Leave empty for any Wi-Fi. Enter a name to match only that network. |
-| **Airplane Mode** | **Don't Care**, **Airplane Mode ON** or **Airplane Mode OFF**. |
-| **Trigger** | **On Match**: run when the condition becomes true (for example, you connect). **On Unmatch**: run when it becomes false (for example, you disconnect). |
+| **Network type** | **Any**, **Wi-Fi** or **Mobile data**. |
+| **Wi-Fi name (SSID)** | Leave it empty for any Wi-Fi. Enter a name to match only that network. |
+| **Airplane mode** | **Doesn't matter**, **Airplane mode on** or **Airplane mode off**. |
+| Runs | **When it matches**: when the condition becomes true (for example, you connect). **When it stops matching**: when it becomes false (for example, you disconnect). |
 
 ::: tip
-To do something when you **arrive** home, use **On Match** with your home Wi-Fi name. To do something when you **leave**, make a second task with **On Unmatch**.
+To do something when you **arrive** home, use **When it matches** with your home Wi-Fi name. To do something when you **leave**, make a second task with **When it stops matching**.
 :::
 
-## Preconditions (Guards)
+### Low battery
 
-Preconditions are checked when a trigger fires. If one is false, the actions do not run.
+Runs once when the battery drops to the level you set (5% to 50%, default 15%) or below, while the phone is not charging.
 
-| Precondition | Checks |
+### Charger
+
+Runs when you plug in the charger (**Plugged in**) or unplug it (**Unplugged**).
+
+### Alarm
+
+Runs when an alarm is **Stopped** or **Snoozed**. Choose **Any alarm** or one alarm. Runs while Scrolla is your live wallpaper.
+
+### Notification
+
+Runs when an app posts a notification.
+
+- **Any app**, or **Choose apps**.
+- **Only with these words**: separate words with commas. Leave it empty to react to every message.
+
+Runs while Scrolla is your live wallpaper. Muted chats and Do Not Disturb stay quiet. This trigger needs notification access. Scrolla reads new notifications to know when to run the task. It doesn't save them or send them anywhere.
+
+## Conditions
+
+Conditions are checked when a trigger fires. If one is false, the actions do not run.
+
+| Condition | Checks |
 |---|---|
-| **Network State / SSID** | Network type, Wi-Fi name (**SSID ==**, **SSID !=** or **Contains**) and Airplane mode. |
-| **Screen State (Locked/Unlocked)** | **Device is Locked**, **Device is Unlocked**, **Screen is Turned Off** or **Screen is Turned On**. |
-| **Battery & Power** | Battery level range and charging state: **Any (Charging or Battery)**, **Must be Charging / Plugged in** or **Must NOT be Charging (On Battery)**. |
-| **Active Playlist** | A playlist **Must Be Active** or **Must NOT Be Active**. |
-| **Time Window & Days** | A time range and the days of the week. Tap the day buttons to toggle them. |
-| **Active Profile** | A profile **Must Be Active** or **Must NOT Be Active**. |
+| **Network or Wi-Fi name** | Network type, Wi-Fi name (**Is**, **Is not** or **Contains**) and airplane mode. |
+| **Screen locked or unlocked** | **Phone is locked**, **Phone is unlocked**, **Screen is off** or **Screen is on**. |
+| **Battery and charging** | A minimum battery level and the charging state: **Any**, **Must be charging** or **Must not be charging**. |
+| **Active playlist** | A playlist **Must be active** or **Must not be active**. |
+| **Time and days** | A time range and the days of the week. Tap the day buttons to turn them on or off. |
+| **Active profile** | A profile **Must be active** or **Must not be active**. |
 
 ## Actions
 
 | Action | What it does |
 |---|---|
-| **Activate Playlist** | Changes which playlists are active. **Action Mode**: **Switch to Playlist** (turn on only these playlists), **Enable Playlist** (turn these on too) or **Disable Playlist**. Tap **Select Playlists...** to select them. |
-| **Activate Lockscreen Playlist** | The same, for the lock screen [profile](profiles.md). |
-| **Next Wallpaper** | Switches to the next wallpaper in the active playlist. |
-| **Activate Task** | Controls another task: **Execute Task**, **Enable Task** or **Disable Task**. |
-| **Set Image Wallpaper** | Sets a normal (not live) image wallpaper from a file path. |
+| **Activate playlist** | Changes which playlists are active. **Mode**: **Switch to playlist** (turn on only these playlists), **Turn on playlist** (turn these on too) or **Turn off playlist**. Tap **Choose playlists…** to choose them. |
+| **Activate lock screen playlist** | The same, for the lock screen [profile](profiles.md). |
+| **Next wallpaper** | Switches to the next wallpaper in the active playlist. |
+| **Activate task** | Controls another task: **Run task**, **Turn on task** or **Turn off task**. |
+| **Set image wallpaper** | Sets a normal (not live) image wallpaper from a file path. |
 | **Play avatar motion** | Every [avatar](avatars.md) on the screen plays the motion you choose, once. |
+| **Play a cut-in** | Plays a [cut-in](cut-ins.md). |
+| **Summon or unsummon a shimeji** | Brings a [shimeji](shimeji.md) out, or puts it away. |
+| **Show shimeji** / **Hide shimeji** | Shows or hides every shimeji, over apps and on the wallpaper. |
 
 You can add more than one action. They run in order.
 
-## The task list
-
-- Each task card shows the next time it will run, for example **Next: ...**, or **No next occurrence**.
-- Tap the card menu to **Edit**, **Duplicate** or **Delete** a task.
-- Long-press tasks to select several. Then use **Bulk Actions** > **Set Profile** or **Move to Folder**.
-- Tap **Validate tasks** to check all tasks for problems.
-
-::: details 🖼️ Screenshot placeholder: `tasks/03-task-list.png`
-The Tasks tab with some task cards and their next run time.
+::: tip Shortcuts for shimeji and cut-ins
+The **Shimeji** and **Cut-ins** tiles on the Home tab make these tasks for you. See [When shimeji show](shimeji.md#when-shimeji-show) and [When cut-ins play](cut-ins.md#when-cut-ins-play).
 :::
 
-## Execution Logs
+## The task list
 
-To see what your tasks did, tap **Execution Logs** on the Tasks tab.
+- Each task card shows when it runs next, for example **Next: ...**, or **No next run**.
+- Tap the card menu to **Edit**, **Duplicate** or **Delete** a task.
+- Long-press tasks to select several. Then **Set profile** or **Move to folder**.
+- Tap **Check tasks** to check all tasks for problems.
+
+::: details 🖼️ Screenshot placeholder: `tasks/03-task-list.png`
+The Tasks page with some task cards and their next run time.
+:::
+
+## Task history
+
+To see what your tasks did, tap **Task history** on the Tasks page.
 
 - Each entry shows the task, the time and the result.
-- Filter by **Status** and **Type** (**Action**, **Trigger** or **Precondition**), or by one task.
-- Tap an entry to see details: **Message**, **Trigger Type**, **Condition Details** and **Error & Cause**.
-- Tap **Clear Logs** to delete all logs.
+- Filter by status and type (**Action**, **Trigger**, **Condition** or **Status change**), or by one task.
+- Tap an entry to see details: **Message**, **Trigger**, **Condition** and **Error and cause**.
+- Tap **Clear history** to delete all entries.
 
-The app keeps logs for 7 days.
+The app keeps entries for 7 days.
 
 ::: tip Task did not run?
-Open **Execution Logs** first. It shows whether the trigger fired and which precondition stopped the task.
+Open **Task history** first. It shows whether the trigger fired and which condition stopped the task.
 :::
 
 ## Example recipes
@@ -146,21 +196,26 @@ Open **Execution Logs** first. It shows whether the trigger fired and which prec
 ### Night wallpapers at 22:00, day wallpapers at 07:00
 
 1. Create a playlist "Night" and a playlist "Day".
-2. Task 1: **Cron**, Weekly, Everyday, 22:00. Action: **Activate Playlist**, **Switch to Playlist**, "Night".
-3. Task 2: **Cron**, Weekly, Everyday, 07:00. Action: **Activate Playlist**, **Switch to Playlist**, "Day".
+2. Task 1: **Schedule**, Weekly, Every day, 22:00. Action: **Activate playlist**, **Switch to playlist**, "Night".
+3. Task 2: **Schedule**, Weekly, Every day, 07:00. Action: **Activate playlist**, **Switch to playlist**, "Day".
 
 ### New wallpaper at 23:00, only while charging
 
-1. Trigger: **Cron**, Weekly, Everyday, 23:00.
-2. Precondition: **Battery & Power**, **Must be Charging / Plugged in**.
-3. Action: **Next Wallpaper**.
+1. Trigger: **Schedule**, Weekly, Every day, 23:00.
+2. Condition: **Battery and charging**, **Must be charging**.
+3. Action: **Next wallpaper**.
 
 ::: info
-To change the wallpaper at a fixed interval, the **Periodic Switch Interval** in [playlist settings](playlists.md#playlist-settings) is simpler than a task.
+To change the wallpaper at a fixed interval, **Switch every** in [playlist settings](playlists.md#playlist-settings) is simpler than a task.
 :::
 
 ### Work wallpapers on office Wi-Fi
 
-1. Trigger: **Network**, WiFi, SSID "Office-WiFi", **On Match**.
-2. Action: **Activate Playlist**, **Switch to Playlist**, "Work".
-3. Make a second task with **On Unmatch** that switches back to your normal playlist.
+1. Trigger: **Network**, Wi-Fi, SSID "Office-WiFi", **When it matches**.
+2. Action: **Activate playlist**, **Switch to playlist**, "Work".
+3. Make a second task with **When it stops matching** that switches back to your normal playlist.
+
+### Charging wallpapers
+
+1. Trigger: **Charger**, **Plugged in**. Action: **Activate playlist**, **Turn on playlist**, "Charging".
+2. Second task: **Charger**, **Unplugged**. Action: **Activate playlist**, **Turn off playlist**, "Charging".

@@ -17,12 +17,16 @@ tag:
 
 A **scene** puts extra things on top of your live wallpaper: **text** (a clock, the date, your battery level or any words), an **audio visualizer** that moves with your music, **shapes**, and 3D [avatars](avatars.md). These things are called **components**. Components sit in **layers**, in front of or behind the wallpaper.
 
-There are two kinds of scene:
+There are four kinds of scene:
 
 | Scene | Where it shows | Where to edit it |
 |---|---|---|
 | **Profile scene** | Around every wallpaper of a [profile](profiles.md). | **Settings** > **Playback** > **Scene** |
 | **Wallpaper scene** | Only while one wallpaper is on screen. | The wallpaper editor > **Wallpaper scene** |
+| **Playlist scene** | On every wallpaper of one playlist. | The playlist > **Settings** > **Scene for every wallpaper** |
+| **Custom scene** | On one wallpaper, only in one playlist. | The playlist > the wallpaper > **Custom settings** > **Custom scene** |
+
+The wallpaper, playlist and custom scenes belong to the wallpaper on screen. When more than one of them applies, the **Multiple scenes** setting decides what shows. See [Multiple scenes](#multiple-scenes).
 
 ::: tip Example
 Put a big clock in the profile scene, so it is always there. Give one sunset picture a wallpaper scene with a thin shape that frames the sun.
@@ -31,8 +35,9 @@ Put a big clock in the profile scene, so it is always there. Give one sunset pic
 ## Open the Scene Editor
 
 - **Profile scene**: tap **Settings** in the bottom bar, then **Playback** > **Scene**. You edit the scene of the profile that you selected in the profile panel. See [Profiles](profiles.md).
-- **Wallpaper scene**: long-press a wallpaper in your library, tap **Configure**, then tap **Wallpaper scene**. A new import gets this option after you save it.
-- **Wallpaper scene in one playlist**: open the playlist, long-press the wallpaper, tap **Override Config**, then tap **Override Scene**. See [Playlists](playlists.md#wallpapers-tab).
+- **Wallpaper scene**: long-press a wallpaper in your library, tap **Edit settings**, then tap **Wallpaper scene**. A new import gets this option after you save it.
+- **Playlist scene**: open the playlist, tap **Settings**, then **Scene for every wallpaper**. The editor previews the scene on a wallpaper of the playlist, so add a wallpaper first. 3D wallpapers don't count. See [Playlists](playlists.md#playlist-settings).
+- **Custom scene**: open the playlist, long-press the wallpaper, tap **Custom settings**, then tap **Custom scene**. See [Playlists](playlists.md#wallpapers-tab).
 
 The editor shows a live preview of your screen. The preview is drawn by the real wallpaper engine, so it looks the same as your live wallpaper.
 
@@ -105,7 +110,7 @@ For direct editing on the preview, tap **Position** > **Free transform**. The do
 - Drag a **corner handle** to scale it, or the **round handle on top** to rotate it.
 - A docked component moves to the nearest screen edge when you let go.
 
-The bar at the top has **Confirm**, **Discard**, **Flip horizontal**, **Flip vertical**, **Undo**, **Redo** and **Fine-tune**. **Fine-tune** opens a small panel with exact values and 1 dp arrows. You can move and resize that panel.
+The bar at the top has **Confirm**, **Discard**, **Flip horizontally**, **Flip vertically**, **Undo**, **Redo** and **Fine-tune**. **Fine-tune** opens a small panel with exact values and 1 dp arrows. You can move and resize that panel.
 
 ::: tip Wallpaper scenes: two fingers move the wallpaper
 In a wallpaper scene, **two fingers** move the wallpaper picture instead of zooming the component. Use it to reach the parts of the picture that are off screen, then drag the component there with one finger. This preview move is not saved.
@@ -176,7 +181,7 @@ Sound takes time to reach your ears. Bluetooth headphones can add almost half a 
 
 The delay is saved for each output: the phone speaker, and each pair of headphones or speaker. It applies to all visualizers. The app uses the delay of the output that plays.
 
-Open it from the visualizer's **Audio** panel > **Calibrate audio sync**, or from **Settings** > **Playback** > **Audio Visualizer** > **Calibrate Audio Sync**.
+Open it from the visualizer's **Audio** panel > **Calibrate audio sync**, or from **Settings** > **Playback** > **Audio visualizer** > **Calibrate audio sync**.
 
 1. Connect the output you want to calibrate, and set a comfortable volume.
 2. Pause other audio. It disturbs the measurement.
@@ -222,12 +227,24 @@ A wallpaper scene belongs to one wallpaper. It comes and goes with that wallpape
 
 - The profile scene shows faded in the preview, so you can place things around it.
 - **Replace group**: hides profile scene components while this wallpaper shows. See [Replace groups](#replace-groups).
-- The **⋮** menu has **Remove scene**. For a cloud wallpaper it has **Reset to cloud scene** and **Update cloud scene**. See [Cloud Storage](cloud-storage.md#change-cloud-wallpapers).
-- A scene made with **Override Scene** in a playlist applies only in that playlist. **Remove scene** there brings back the wallpaper's own scene.
+- The **⋮** menu has **Remove scene**. For a cloud wallpaper it has **Go back to the cloud scene** and **Update the cloud scene**. See [Cloud Storage](cloud-storage.md#change-cloud-wallpapers).
+- A **Custom scene** in a playlist applies only in that playlist. **Remove scene** there brings back the wallpaper's own scene.
+- The editor previews only the scene you edit. Scenes below it show faded. Scenes above it are hidden.
+
+## Multiple scenes {#multiple-scenes}
+
+One wallpaper can have a wallpaper scene, a playlist scene and a custom scene at the same time. **Settings** > **Playback** > **Multiple scenes** decides what shows:
+
+| Option | What shows |
+|---|---|
+| **Override** (default) | One scene: the wallpaper's custom scene in the playlist, else the playlist's scene, else the wallpaper's own. |
+| **Stack** | All of them. The wallpaper's own scene is at the back, then the playlist scene, then the custom scene on top. A scene on top hides the items below it that share its replace group. |
+
+In both modes, the profile scene shows around the result. With **Stack**, at most one avatar shows: an avatar in a higher scene hides the avatars below it.
 
 ## Replace groups {#replace-groups}
 
-A **replace group** is a name that you give to components, for example `clock`. While a wallpaper scene shows a component of a group, the profile scene's components of the same group are hidden.
+A **replace group** is a name that you give to components, for example `clock`. While a wallpaper scene shows a component of a group, the profile scene's components of the same group are hidden. With **Stack**, a scene also hides the components of the same group in the scenes below it.
 
 For example: your profile scene has a clock in the group `clock`. One wallpaper has its own clock, also in the group `clock`. While that wallpaper shows, only its own clock shows.
 
@@ -238,7 +255,7 @@ For example: your profile scene has a clock in the group `clock`. One wallpaper 
 
 ## Save and leave
 
-Tap **Save** in the dock. If you go back with unsaved changes, the app asks **Discard changes?**.
+Tap **Save** in the dock. If you go back with unsaved changes, the app asks **Discard your changes?**.
 
 Scenes are part of your [backups](backup-restore.md).
 

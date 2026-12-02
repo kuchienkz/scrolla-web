@@ -7,9 +7,24 @@ cover: /assets/images/cover3.jpg
 
 ## **Version 3.0 (Beta)**
 
-The 3.0 Beta is available on Google Play to Beta testers. Some users may not have access to it yet. The [guides](guides/README.md) follow this version.
+The 3.0 Beta is available on Google Play to Beta testers. Some users may not have access to it yet. The latest version is **3.0.8**. The [guides](guides/README.md) follow this version.
 
-### New
+### 3.0.8
+
+- **Home tab**: the app opens on a new Home tab with tiles for **Playlists**, **Tasks**, **Alarms**, **Shimeji** and **Cut-ins**, the **Live wallpaper** button and your latest wallpapers. Playlists and Tasks are no longer tabs. See [App Tour](guides/app-tour.md).
+- **Quick start and tours**: a **Quick start** card walks you to your first live wallpaper, and short tours point out the main buttons. Show them again in **Settings** > **Tutorials**.
+- **Alarms**: an alarm clock that rings with your wallpaper, a playlist or a scene, your own sounds, six ways to stop it, snooze, and looks that change by day, time, Wi-Fi or battery. See [Alarms](guides/alarms.md).
+- **Shimeji**: little characters that walk over your apps or on your wallpaper. Show them all day or summon them with tasks. See [Shimeji](guides/shimeji.md).
+- **Cut-ins**: short bursts of art, text and sound on new messages, the charger, Wi-Fi, low battery or alarms. Start from a template or build your own in the timeline studio, with a separate landscape layout. See [Cut-ins](guides/cut-ins.md).
+- **New task triggers**: **Low battery**, **Charger**, **Alarm** and **Notification**. New actions play a cut-in and show, hide, summon or unsummon shimeji. Schedules accept `#` and `L` forms, such as the last Friday of the month. See [Tasks](guides/tasks.md).
+- **Playlist scenes**: one scene for every wallpaper of a playlist. The **Multiple scenes** setting shows one scene or stacks them all. See [Multiple scenes](guides/scenes.md#multiple-scenes).
+- **Resources**: tiles for **Wallpapers**, **Tags**, **Avatars**, **Sounds**, **Shimeji** and **Cut-ins**, and a **Storage** card that shows what takes up space and clears temporary files. Wallpapers on your phone can go in folders. See [Managing Your Wallpaper Library](guides/managing-wallpapers.md#folders).
+- **Backups**: alarms, sounds, shimeji and cut-ins are in backups. Cloud backups now carry your avatar, sound, shimeji, cut-in and theme files too. See [Backup & Restore](guides/backup-restore.md).
+- **Delete account**: delete your Scrolla account and its data from **Settings** > your picture > **Delete account**. See [Delete Your Account and Data](legals/delete-account.md).
+- Clearer wording across the app. The guides use the new labels.
+- Fixes: the alarm screen opens when the phone is locked, and shimeji stay on the home screen after you unlock.
+
+### New in 3.0
 
 - **Scenes**: text, an audio visualizer and shapes on top of your wallpaper, edited in a live Scene Editor. Wallpapers can have their own scene. See [Scenes](guides/scenes.md).
 - **Text and variables**: any text in your own font, size, color, shadow and outline, with live values such as the time, the date, the battery level, the volume and the network. The digital clock is now a text component; your clocks keep their look. See [Text and variables](guides/scenes.md#text) and [Variables](guides/variables.md).
@@ -19,6 +34,7 @@ The 3.0 Beta is available on Google Play to Beta testers. Some users may not hav
 - **Themes**: built-in and custom app themes per profile, a second theme for dark mode, and pictures or your wallpaper behind the pages. See [App Themes](guides/themes.md).
 - **Home Screen Widget** and a **Next wallpaper** Quick Settings tile. See [Home Screen Widget](guides/home-screen-widget.md).
 - **Custom Repositories**: search and download from public wallpaper APIs. See [Custom Repositories](guides/custom-repositories.md).
+- **Avatars**: a 3D VRM character on your wallpaper, with motion sets that react to touch, shakes and music. See [Avatars](guides/avatars.md).
 - **Audio sync calibration**: measure the sound delay of each output (phone speaker, Bluetooth headphones) so the visualizer bars match the sound. See [Calibrate audio sync](guides/scenes.md#calibrate-audio-sync).
 - **Video sound**: video wallpapers can play their audio, with volume and fade. See [Wallpaper Settings](guides/wallpaper-settings.md#audio).
 - **Loading and Fallback wallpapers**: choose what shows while wallpapers load, or when none is available.

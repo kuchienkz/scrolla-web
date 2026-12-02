@@ -114,7 +114,7 @@ While the wallpaper is not visible, for example inside another app, Scrolla does
 
 Only **Network name** needs a permission: Android gives the Wi-Fi name only to apps with **location access**, and only while location is on. Your location is never read or stored.
 
-Without that access, **Network name** is greyed out in the list, with the reason. Tap **Allow** to open the **Permissions Manager**. When you come back, the variable is available. If you take the permission away later, the wallpaper shows the **Text when unavailable** of the variable.
+Without that access, **Network name** is greyed out in the list, with the reason. Tap **Allow** to open the **Permissions**. When you come back, the variable is available. If you take the permission away later, the wallpaper shows the **Text when unavailable** of the variable.
 
 ## Mistakes in a code
 
