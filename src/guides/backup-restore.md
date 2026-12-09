@@ -112,3 +112,5 @@ A backup can link to cloud wallpapers from more than one Google Drive. If one of
 5. Set the live wallpaper again. See [Quick Start](quick-start.md#step-4-set-scrolla-wallpaper-as-your-live-wallpaper).
 
 If all your wallpapers are in your Google Drive, you can use a **cloud backup** instead: connect the same Drive on the new phone, then restore. A cloud backup also brings your avatars, sounds, shimeji, cut-ins and theme pictures. Each file is uploaded once, encrypted, and only when the drive does not have it yet.
+
+With [Scrolla Pro](scrolla-pro.md#devices), the new phone takes one of your 5 device spots when you sign in. If you no longer use the old phone, remove it on the **Devices** page.

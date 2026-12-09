@@ -61,15 +61,27 @@ With a cash payment or some e-wallets, Google Play waits for the payment. The ap
 The Scrolla Pro page with the Yearly and Monthly plans.
 :::
 
-## Pro on every device
+## Pro on up to 5 devices {#devices}
 
-Sign in with the same Scrolla account on another phone, and Pro is there. The app remembers your Pro status, so it also works offline.
+Sign in with the same Scrolla account on another phone, and Pro is there. One account can use Pro on up to **5 devices**. The app remembers your Pro status, so it also works offline. A gift works the same way.
+
+To see your devices, open your **Account** (tap your picture at the top of **Settings**), then tap **Devices** in the Scrolla Pro section.
+
+::: details 🖼️ Screenshot placeholder: `pro/03-devices.png`
+The Devices page with three devices, one marked "this device".
+:::
+
+- **A sixth device** stays signed in and keeps the free features, but Pro is off there. The app tells you when this happens. Remove a device you don't use anymore, then tap **Add this device** on the new one. The Pro page checks this before you pay, so you never buy Pro for a device that can't use it.
+- **Removing a device** turns Pro off on it. Scrolla keeps working there, and the device stays signed in. A removed device comes back only when you tap **Add this device** on it. You can remove 2 devices every 30 days.
+- **Devices you don't use** stop counting by themselves. If you don't open Scrolla on a device for 90 days, its spot is free again. The wallpaper on that device keeps playing. When you open Scrolla there again, it takes a free spot without asking.
+- **Need more than 5?** Tap **Ask for more devices** on the Devices page. It opens an email with your account ID filled in. Tell me how many devices you need.
+- A work profile or a second user on the same phone counts as a separate device. Reinstalling the app or clearing its data does not.
 
 A purchase stays with the account that bought it. If you are signed in to another account, the app says **This purchase belongs to another Scrolla account** and shows a hint of the right email address.
 
 ## Restore purchases
 
-New phone or reinstalled app? Sign in with the same account. Pro comes back on its own. If it does not, go to **Settings** > **Scrolla Pro** and tap **Restore purchases**.
+New phone or reinstalled app? Sign in with the same account. Pro comes back on its own if one of your [5 device spots](#devices) is free. A reinstall on the same phone uses the same spot. If Pro does not come back, go to **Settings** > **Scrolla Pro** and tap **Restore purchases**.
 
 ## Change, cancel or renew
 
@@ -108,6 +120,6 @@ A playlist with the Locked badge.
 
 **I have free Pro but I still see ads.** Free Pro (the beta, a promotion or a gift) keeps the ads. Only a Pro subscription removes them.
 
-**I paid but I still see ads.** Check that you are signed in with the account you bought Pro with, and that the phone was online at least once since. Then tap **Restore purchases**. If it still does not work, email **wahyupamengas.developer@gmail.com**.
+**I paid but I still see ads.** Check that you are signed in with the account you bought Pro with, and that the phone was online at least once since. If the app says **Pro is off on this device**, your 5 device spots are full: see [Pro on up to 5 devices](#devices). Otherwise tap **Restore purchases**. If it still does not work, email **wahyupamengas.developer@gmail.com**.
 
 **Refunds** follow [Google Play's refund policies](https://support.google.com/googleplay/answer/2479637).

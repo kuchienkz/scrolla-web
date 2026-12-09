@@ -11,7 +11,7 @@ tag:
 
 # Privacy Policy
 
-**Last updated: November 25, 2026**
+**Last updated: December 9, 2026**
 
 This Privacy Policy explains what happens to your information when you use the **Scrolla Wallpaper** app for Android (the "App"). Please read it together with the [Terms and Conditions](terms_conditions.md).
 
@@ -92,9 +92,10 @@ Scrolla Pro is a subscription sold through **Google Play**. Buying it needs the 
 - **Sent to Google Play:** with each purchase, the App sends a **hashed account ID**: a one-way SHA-256 code made from your Scrolla account ID. It contains no name or email address. Google Play stores it with the purchase, so a purchase can only unlock the account that made it.
 - **Checked by my server:** the App sends the purchase token that Google Play gives it to my server (Firebase Cloud Functions). The server asks the **Google Play Developer API** about the purchase. Google Play also tells the server about renewals, cancellations and refunds.
 - **Stored in Cloud Firestore:** your Pro status (plan, subscription state, end date, whether it renews), your purchase history (order ID, plan, price, currency, state, date), and the link between a purchase token and your account. Only my server writes these records. You can read your own Pro status and history in the App.
-- **Stored on your device:** your last known Pro status, so the App works offline, and the end time of a "no ads until midnight" reward.
+- **Devices:** Pro works on up to 5 devices per account. For each device where you sign in, Cloud Firestore stores a **hashed device ID** (a one-way SHA-256 code made from your account ID and Android's device ID; the device ID itself never leaves your phone), the device model name, the App version, and when the device was added, last opened the App, or was removed. Only my server writes these records. You can see and remove them on the **Devices** page in the App.
+- **Stored on your device:** your last known Pro status and device status, so the App works offline, and the end time of a "no ads until midnight" reward.
 
-I use this information only to give you Pro, to stop one purchase from unlocking more than one account, and to answer support requests. Google Play processes your payment under [Google's Privacy Policy](https://policies.google.com/privacy).
+I use this information only to give you Pro, to stop one purchase from unlocking more than one account, to apply the device limit, and to answer support requests. Google Play processes your payment under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 The rewarded ad ("watch an ad, no ads until midnight") is shown by Google AdMob, as described under [Advertising](#advertising).
 
@@ -146,7 +147,7 @@ These providers may process information in countries other than yours, including
 
 - Information on your device: until you delete it or uninstall the App.
 - Crash and error reports: for a limited time, then deleted automatically by Sentry. Reports sent before you chose **Off** stay until then; to have them deleted sooner, contact me.
-- Account profile, Pro status, purchase records, backup key, and your bug reports, feature suggestions and translation reports: while your account exists. When you delete your account in the App, my server deletes them at once, usually within a few minutes. When you ask me by email, I delete them within 30 days. See [Delete your account and data](delete-account.md) for the full list. Deleting the account does not cancel a subscription: cancel it in Google Play first. Google Play keeps its own order records under Google's policies and as tax and accounting law requires.
+- Account profile, Pro status, purchase records, device list, backup key, and your bug reports, feature suggestions and translation reports: while your account exists. When you delete your account in the App, my server deletes them at once, usually within a few minutes. When you ask me by email, I delete them within 30 days. See [Delete your account and data](delete-account.md) for the full list. Deleting the account does not cancel a subscription: cancel it in Google Play first. Google Play keeps its own order records under Google's policies and as tax and accounting law requires.
 - Advertising data: as described in Google's policies.
 
 ## Your choices and rights

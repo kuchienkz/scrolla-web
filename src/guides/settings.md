@@ -174,4 +174,4 @@ The **App version** is at the bottom of the Settings page. Include it when you r
 
 ## Account
 
-To sign in, tap **Sign in with Google** at the top of the Settings page. When you are signed in, tap your picture to open your **Account**, with **Purchase history**, **Bug reports**, **Sign out** and **Delete account**. See [Delete Your Account and Data](../legals/delete-account.md).
+To sign in, tap **Sign in with Google** at the top of the Settings page. When you are signed in, tap your picture to open your **Account**, with **Purchase history**, **Devices** (the devices that use your [Scrolla Pro](scrolla-pro.md#devices)), **Bug reports**, **Sign out** and **Delete account**. See [Delete Your Account and Data](../legals/delete-account.md).

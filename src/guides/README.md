@@ -53,7 +53,7 @@ Step-by-step tutorials for **Scrolla Wallpaper**. They follow the **3.0 Beta** r
 
 ## Scrolla Pro
 
-- [Scrolla Pro](scrolla-pro.md): no ads and unlimited playlists and tasks; slot limits, locked items, restore and cancel.
+- [Scrolla Pro](scrolla-pro.md): no ads and unlimited playlists and tasks; slot limits, up to 5 devices, locked items, restore and cancel.
 
 ## Reference
 

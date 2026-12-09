@@ -11,7 +11,7 @@ tag:
 
 # Delete Your Account and Data
 
-**Last updated: November 25, 2026**
+**Last updated: December 9, 2026**
 
 This page explains how to delete your **Scrolla Wallpaper** account and the data that belongs to it. The App is made by **Kuchienkz**. You only have an account if you signed in with Google in the App; without one, there is nothing on my server to delete.
 
@@ -36,7 +36,7 @@ I delete the account and its data within 30 days and reply when it is done. I ma
 ## What is deleted
 
 - Your account (Firebase Authentication) and your profile: account ID, email address, display name and profile photo link.
-- Your Pro status, your purchase history, and the links between your purchases and your account.
+- Your Pro status, your purchase history, the links between your purchases and your account, and your device list.
 - The account key of your encrypted backups. Backups locked to your account **cannot be opened** after this. To keep a backup, make a new one with a password first.
 - Your bug reports, feature suggestions and translation reports, with their status.
 - A free Pro gift, if you had one.
