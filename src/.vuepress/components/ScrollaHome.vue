@@ -9,7 +9,7 @@ const wallpaper = withBase("/assets/images/cover3.jpg");
 const shortcuts = [
   { icon: "rocket", title: "Quick Start", text: "Set up in five minutes", link: "/guides/quick-start.html" },
   { icon: "book-open", title: "All guides", text: "Every feature, step by step", link: "/guides/" },
-  { icon: "bolt", title: "What's new", text: "3.0 Beta changes", link: "/changelogs.html" },
+  { icon: "bolt", title: "What's new", text: "3.1 Beta changes", link: "/changelogs.html" },
   { icon: "life-ring", title: "Help & FAQ", text: "Fixes and bug reports", link: "/guides/troubleshooting.html" },
 ];
 
@@ -31,7 +31,7 @@ const features = [
   <div class="sh">
     <section class="sh-hero">
       <div class="sh-hero-text">
-        <span class="sh-pill"><span class="sh-dot" aria-hidden="true" />3.0 Beta on Google Play</span>
+        <span class="sh-pill"><span class="sh-dot" aria-hidden="true" />3.1 Beta on Google Play</span>
         <h1 class="sh-title">Don't crop it.<br /><span class="sh-mark">Scroll it.</span></h1>
         <p class="sh-lead">
           Scrolla Wallpaper is a live wallpaper app for Android. It slowly

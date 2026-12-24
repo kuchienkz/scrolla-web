@@ -1,7 +1,7 @@
 ---
 icon: compass
 order: 3
-date: 2026-12-02
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -68,15 +68,15 @@ The Home tab with the Live wallpaper button, the tiles and the Latest wallpapers
 
 ## Resources tab
 
-- **Tiles**: **Wallpapers**, **Tags**, **Avatars**, **Sounds**, **Shimeji** and **Cut-ins**.
-- **Storage** card: how much space Scrolla uses, split into wallpapers, thumbnails, cached wallpapers, avatars, sounds, shimeji and cut-ins, playlists, tags and settings, the app and **Temporary files**. Tap **Clear** next to **Temporary files** to free space.
+- **Storage** card (top): how much space Scrolla uses. Tap it to see the free space and the use by wallpapers, thumbnails, cached wallpapers, avatars, sounds, shimeji and cut-ins, playlists, tags and settings, the app and **Temporary files**. Tap **Clear** next to **Temporary files** to free space.
+- **List**: **Avatars**, **Cut-ins**, **Shimeji**, **Sounds**, **Tags** and **Wallpapers**, sorted by name.
 - **Tag sets** button (top-right): manages tag sets.
 - **+** button (bottom-right): add wallpapers (with or without metadata), or create a custom wallpaper, also with an avatar (**Create VRM wallpaper**).
 
 More: [Importing Wallpapers](importing-wallpapers.md), [Managing Your Wallpaper Library](managing-wallpapers.md), [Tags & Datasets](tags-and-datasets.md), [Avatars](avatars.md).
 
 ::: details 🖼️ Screenshot placeholder: `app-tour/03-resources-tab.png`
-The Resources tab with the tiles and the Storage card.
+The Resources tab with the Storage card and the list.
 :::
 
 ## Settings tab
@@ -85,12 +85,12 @@ At the top, **Live wallpaper** shows whether the live wallpaper runs, with **Set
 
 | Page | What you find there |
 |---|---|
-| **Playback** | Playlist defaults, default wallpaper settings, the [Scene](scenes.md), loading and fallback wallpapers, frame rate, preloading. |
+| **Playback** | Playlist defaults, default wallpaper settings, the [Scene](scenes.md), loading and fallback wallpapers, [task timing](tasks.md#scheduled-task-timing), frame rate, preloading. |
 | **Cloud and storage** | Cloud libraries, [Custom Repositories](custom-repositories.md), backup, transfers, cache. |
 | **Performance** | Thumbnails, background work. |
 | **Appearance and content** | [Theme](themes.md), [Home Screen Widget](home-screen-widget.md), sensitive content. |
 | **Privacy and permissions** | Permissions, ad choices. |
-| **Advanced** | Logs, debug info, database export, reset. |
+| **Advanced** | Reset all settings. Also logs, debug info and database export in [Developer mode](settings.md#developer-mode). |
 
 When you are signed in, your picture at the top-right opens your account. You can also delete your account there. See [Delete Your Account and Data](../legals/delete-account.md).
 

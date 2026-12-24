@@ -1,7 +1,7 @@
 ---
 icon: list
 order: 7
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -95,7 +95,7 @@ These settings control **when** the wallpaper changes. Set the default for all p
 
 | Setting | What it does |
 |---|---|
-| **Switch every** | Change the wallpaper every N seconds. Set it to `0` to turn it off. |
+| **Switch every** | Change the wallpaper every N seconds. Set it to `0` to turn it off. A duration in a wallpaper's own settings comes first. |
 | **Shuffle** | Play wallpapers in random order. |
 | **Switch on unlock** | Change the wallpaper when you unlock your phone. |
 | **Switch on lock** | Change the wallpaper when the screen turns off. |

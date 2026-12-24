@@ -7,7 +7,7 @@ dir:
 
 # Guides
 
-Step-by-step tutorials for **Scrolla Wallpaper**. They follow the **3.0 Beta** release on Google Play (version 3.0.8). If this is your first time, start with **Quick start**.
+Step-by-step tutorials for **Scrolla Wallpaper**. They follow the **3.1 Beta** release on Google Play (version 3.1.0). If this is your first time, start with **Quick start**.
 
 ## Getting started
 
@@ -39,7 +39,7 @@ Step-by-step tutorials for **Scrolla Wallpaper**. They follow the **3.0 Beta** r
 - [Profiles (Home & Lock Screen)](profiles.md): separate setups for each screen.
 - [Tasks](tasks.md): change wallpapers or playlists automatically by time, network, charger, notifications and more.
 - [Alarms](alarms.md): an alarm clock with your wallpaper or scene, your own sounds, and looks that change by rule.
-- [Shimeji](shimeji.md): little characters that walk over your apps or your wallpaper, all day or on a schedule.
+- [Shimeji](shimeji.md): little characters that walk over your apps or your wallpaper, all day or on a schedule, with bursts that fill the screen.
 - [Cut-ins](cut-ins.md): short bursts of art, text and sound on new messages, the charger and other events, with a timeline studio.
 - [Home Screen Widget & Quick Settings](home-screen-widget.md): control the wallpaper, shimeji and cut-ins from your home screen and Quick Settings.
 - [App Themes](themes.md): colors and backgrounds of the app, per profile.

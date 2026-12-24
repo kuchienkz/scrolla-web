@@ -1,7 +1,7 @@
 ---
 icon: gear
 order: 19
-date: 2026-12-02
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -54,6 +54,10 @@ On Android 10 and newer, the app can only read the Wi-Fi name when **Location (G
 - **Multiple scenes**: what shows when a wallpaper has its own scene, a playlist scene and a custom scene in the playlist. **Override** shows one of them. **Stack** shows all of them, one on top of the other. See [Multiple scenes](scenes.md#multiple-scenes).
 - **Loading wallpaper** and **Fallback wallpaper**: what shows while wallpapers are being prepared, and when no wallpaper is available. See [Wallpaper Settings](wallpaper-settings.md#loading-and-fallback-wallpapers).
 
+### Tasks
+
+**Scheduled task timing**: **Normal**, or **Alarm clock** for tasks that must start on time while your phone sleeps. See [Scheduled task timing](tasks.md#scheduled-task-timing).
+
 ### Audio Visualizer
 
 - **Best sampling rate**: each reading is a short slice of the sound, about 21 ms. On: the readings follow each other without gaps, about 47 per second, so every part of the music is read and short beats are not missed. Off: 20 readings per second. They cover less than half of the sound, so short drum hits can be missed. Off uses slightly less battery. This setting applies only with [microphone access](scenes.md#audio-visualizer). The sound of video wallpapers is always read in full.
@@ -94,7 +98,8 @@ On Android 10 and newer, the app can only read the Wi-Fi name when **Location (G
 ### Cache
 
 - **Cache size limit**: the maximum space for cloud thumbnails and downloads (100 MB to 10 GB).
-- **Clean up the cache**: deletes old cached cloud wallpapers every N days (0 to 30). Set it to **Never** to keep them.
+- **Clean up the cache**: deletes old cached cloud wallpapers every N days (0 to 30). Set it to **Never** to keep them. Wallpapers that playlists or tasks use are never deleted.
+- **Clean up now**: runs the cleanup at once and shows how much space it freed.
 
 ### Misc
 
@@ -155,12 +160,21 @@ Your wallpapers, playlists, tags and settings are never sent.
 
 ## Advanced
 
+**Reset all settings** resets all settings to their defaults. Your wallpapers, playlists and tasks are not deleted.
+
+### Developer mode {#developer-mode}
+
+Tools for finding bugs are hidden until you need them. To show them, tap **App version** at the bottom of the Settings page seven times. **Advanced** then has a **Developer** section:
+
 | Item | What it does |
 |---|---|
+| **Developer mode** | Turn it off to hide these tools again. |
 | **Live wallpaper log** | Shows service events, wallpaper switches and errors. Logs are deleted after 3 days. |
 | **Show debug info** | Shows technical information on the wallpaper. It can slow down the wallpaper. |
-| **Export database** | Saves a copy of the app database to your Downloads folder. The developer can ask for it to find a bug. |
-| **Reset all settings** | Resets all settings to their defaults. Your wallpapers, playlists and tasks are not deleted. |
+| **Debug info look** | The size and style of the debug info. |
+| **Export database** | Opens the share menu with a copy of the app database. It contains your account email and logs, so send it only to the developer, when asked. |
+
+Developer mode also adds technical details to error messages, task history and transfers.
 
 ## Guides, Tutorials and Licenses
 

@@ -1,7 +1,7 @@
 ---
 icon: life-ring
 order: 20
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -17,7 +17,7 @@ tag:
 2. Check that at least one playlist is **on** (switch on the playlist card) and has wallpapers.
 3. Check that you are looking at the right [profile](profiles.md). The Playlists page title shows the profile you are editing.
 4. Tap **Restart live wallpaper**.
-5. Open **Settings** > **Advanced** > **Live wallpaper log** and look for errors.
+5. Turn on [Developer mode](settings.md#developer-mode), then open **Settings** > **Advanced** > **Live wallpaper log** and look for errors.
 
 ## The wallpaper does not switch
 
@@ -36,6 +36,10 @@ tag:
 
 Change **Speed (pixels per second)** in the Loop animation. See [Animations](animations.md#single-axis-scroll-settings).
 
+## My shimeji block a game or an app
+
+Long-press a shimeji and tap **Hold all in place**, or **Hide all**. See [Long-press menu](shimeji.md#long-press-menu).
+
 ## The wallpaper is cut off, too big or in the wrong place
 
 Use [Pre-Transform](wallpaper-settings.md#pre-transform) to zoom, move or rotate it. You can set different values for portrait and landscape.
@@ -53,6 +57,7 @@ Some phones stop live wallpapers after a restart, or stop apps in the background
 2. Allow **Alarms and reminders** in **Settings** > **Privacy and permissions** > **Permissions**.
 3. Check that the task is **Enabled** and its **Runs (0 = no limit)** is not used up.
 4. Turn off battery optimization for Scrolla Wallpaper.
+5. If tasks start late while your phone sleeps, set **Settings** > **Playback** > **Scheduled task timing** to **Alarm clock**. See [Scheduled task timing](tasks.md#scheduled-task-timing).
 
 ## Wi-Fi tasks do not work
 
@@ -72,7 +77,7 @@ Some phones stop live wallpapers after a restart, or stop apps in the background
 - Turn off **Preload videos**.
 - Lower **Preload next wallpapers**.
 - Use images instead of videos, or use the **Static** loop for very big images.
-- Turn off **Show debug info**.
+- Turn off **Show debug info** in **Settings** > **Advanced**, if it is on.
 
 ## The audio visualizer does not move
 
@@ -115,7 +120,7 @@ Alarms need notifications, **Alarms and reminders** and, for the alarm screen, f
 
 - Open the **Storage** card on the **Resources** tab to see what takes up space. Tap **Clear** next to **Temporary files**.
 - Lower **Cache size limit** in **Settings** > **Cloud and storage**.
-- Set **Clean up the cache** to a small number of days.
+- Set **Clean up the cache** to a small number of days, or tap **Clean up now**.
 - Use **Clear cache** on wallpapers you do not use often.
 - Move wallpapers to the cloud with **Move to Cloud**, then **Remove from phone** the ones you do not need offline.
 
@@ -134,6 +139,6 @@ Without an account, email the developer with:
 
 1. **Steps to reproduce**: what you did, step by step, before the problem happened. This is the most important part.
 2. **Phone model** and **Android version** (required).
-3. **App version**: see **Settings** > **Advanced** > **App version**.
+3. **App version**: see **App version** at the bottom of the **Settings** page.
 4. Your launcher or custom ROM, if you use one.
-5. Optional: screenshots, and logs from **Live wallpaper log** or **Task history**. If the developer asks for it, use **Export database** in **Settings** > **Advanced**.
+5. Optional: screenshots, and the file from **Task history** > **Export history**. If the developer asks for the **Live wallpaper log** or **Export database**, turn on [Developer mode](settings.md#developer-mode) first.

@@ -1,7 +1,7 @@
 ---
 icon: clock
 order: 13
-date: 2026-12-02
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -22,7 +22,7 @@ A task changes your wallpaper setup automatically. Each task has three parts:
 :::
 
 ::: warning Permissions
-For exact times, allow **Alarms and reminders**. For Wi-Fi names, allow **Precise location** and turn on Location (GPS). For notification triggers, allow notification access. See **Settings** > **Privacy and permissions** > **Permissions**.
+For exact times, allow **Alarms and reminders**. The Tasks page shows **Scheduled tasks may run late** while it is off. For Wi-Fi names, allow **Precise location** and turn on Location (GPS). For notification triggers, allow notification access. See **Settings** > **Privacy and permissions** > **Permissions**.
 :::
 
 ## Create a task
@@ -95,6 +95,17 @@ Day-of-week numbers count Monday as 1 and Sunday as 7. If the task card shows **
 ::: details 🖼️ Screenshot placeholder: `tasks/02-cron-weekly.png`
 The schedule editor on the Weekly tab with some days and a time selected.
 :::
+
+#### Scheduled task timing {#scheduled-task-timing}
+
+Some phones hold tasks back while they sleep, so a task set for 04:00 can start hours late. To change this, go to **Settings** > **Playback** > **Tasks** > **Scheduled task timing**:
+
+| Option | Plus | Minus |
+|---|---|---|
+| **Normal** (default) | No alarm icon. Your clock and lock screen show only your real alarms. | While your phone sleeps, it may hold a task back, so the task can start late. |
+| **Alarm clock** | Tasks start on time, even while your phone sleeps. | An alarm icon shows in the status bar, and your next task shows as your next alarm. Uses a little more battery. |
+
+**Alarm clock** needs **Alarms and reminders**. Until you allow it, tasks use **Normal**. The setting applies to every scheduled task.
 
 ### Network
 
@@ -181,7 +192,9 @@ The Tasks page with some task cards and their next run time.
 To see what your tasks did, tap **Task history** on the Tasks page.
 
 - Each entry shows the task, the time and the result.
-- Filter by status and type (**Action**, **Trigger**, **Condition** or **Status change**), or by one task.
+- Filter by date, by status, by type (**Action**, **Trigger**, **Condition**, **Status change**, **Schedule** or **Reschedule**), or by one task. **Reset** clears the filters.
+- **Schedule** and **Reschedule** entries show when your scheduled tasks run next, and why that changed.
+- Tap **Export history** to save the entries that match your filters as a file in Downloads.
 - Tap an entry to see details: **Message**, **Trigger**, **Condition** and **Error and cause**.
 - Tap **Clear history** to delete all entries.
 

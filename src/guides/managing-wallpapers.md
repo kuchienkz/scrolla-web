@@ -1,7 +1,7 @@
 ---
 icon: images
 order: 5
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -69,7 +69,7 @@ To move wallpapers, select them, then tap **Move to folder**. Deleting a folder 
 
 To give a wallpaper a name of its own, use **Rename wallpaper**. Leave it empty to show the file name.
 
-Avatars, sounds, shimeji and cut-ins have folders too.
+Avatars, sounds, shimeji and cut-ins have folders too. Their actions include **Export to Downloads**.
 
 ## Select many wallpapers
 
@@ -89,6 +89,7 @@ Some actions are available only for some wallpapers. If an action is not availab
 |---|---|
 | **Edit settings** | Edit tags and settings of a local wallpaper. |
 | **Edit settings (override)** | Change the settings of a subscribed or temporary cloud wallpaper without changing the original on the cloud. |
+| **Go to source** | Show the wallpaper that a temporary wallpaper came from, in your library or in the cloud. One wallpaper at a time. To see all wallpapers again, remove the **Source** filter above the grid. |
 | **Save a copy** | Save a copy of the wallpaper file to your Downloads folder. |
 | **Compute fingerprints** | Compute a picture "fingerprint". The app uses it to find duplicates. |
 | **Read picture size** | Read the width and height of the wallpaper again. |
@@ -100,7 +101,7 @@ Some actions are available only for some wallpapers. If an action is not availab
 | **Move to phone** | Download a cloud wallpaper and turn it into a normal local wallpaper. |
 
 ::: warning
-**Delete** and **Delete permanently** cannot be undone. A deleted wallpaper no longer plays in any playlist.
+**Delete** and **Delete permanently** cannot be undone. A deleted wallpaper no longer plays in any playlist. If Google Drive can't delete a cloud wallpaper, the app tells you and keeps it in your library, so you can try again.
 :::
 
 ::: details 🖼️ Screenshot placeholder: `library/02-wallpaper-actions.png`

@@ -1,7 +1,7 @@
 ---
 icon: cloud
 order: 16
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -141,11 +141,29 @@ Open **Libraries and sources** and tap the drive.
 |---|---|
 | **Scan** / **Scan again** | Downloads the details of all cloud wallpapers to your device. Search, sorting and paging become faster and work offline. Run **Scan again** after you add wallpapers from another device. |
 | **Find look-alikes** | Finds wallpapers that look the same. Needs an index. For each set, tap **Keep best** to keep the best quality copy, or **Leave as is**. You can also delete single copies. |
-| **Check for missing parts** | Finds incomplete wallpapers on the cloud (missing thumbnail or metadata files) and can repair them. |
+| **Check for missing parts** | Finds wallpapers on the cloud that miss their file, preview, or tags and settings, and helps you fix them. See [Fix wallpapers with missing parts](#missing-parts). |
 
 ::: warning
 Deleting a duplicate from the cloud deletes the file from your Google Drive. You cannot undo this.
 :::
+
+### Fix wallpapers with missing parts {#missing-parts}
+
+An upload that stopped halfway can leave a wallpaper incomplete. To fix it:
+
+1. Under **Check for missing parts**, tap **Check**. The check only reads your library. If nothing is missing, the app says so.
+2. Each incomplete wallpaper is listed with what is missing: **No file**, **No preview** or **No tags or settings**. Tap **Resolve** to choose a fix. A fix that fits is often picked for you.
+3. When every wallpaper has a fix, tap **Confirm and fix**. Nothing changes in your Google Drive before that.
+
+| Fix | When | What it does |
+|---|---|---|
+| **Make a new preview** | The preview is missing. | Builds the preview from the wallpaper file. |
+| **Add tags and settings** | The tags and settings are missing. | Opens the editor. Choose **Safe** or **Sensitive** before you save. Sensitive wallpapers follow your **Sensitive content** setting. |
+| **Pick a new file** | The wallpaper file is missing. | Replaces it with a file from your phone. Tags and settings stay if they are still there. |
+| **Delete what's left** | Always | Deletes the remaining parts from your Google Drive. If the wallpaper file is still there, this deletes the wallpaper itself. The app asks first. You cannot undo this. |
+| **Leave for now** | Always | Changes nothing. The wallpaper shows up again at the next check. |
+
+Some fixes download the wallpaper first. The page shows the size, and the app asks before it uses mobile data. If a wallpaper was added less than an hour ago, another device may still be uploading it, so leave it for now. Wallpapers that couldn't be fixed stay on the list, so you can try again.
 
 ::: details 🖼️ Screenshot placeholder: `cloud/02-drive-details.png`
 The drive details page with Account Details, Usage & Subscriptions and Maintenance.
@@ -190,7 +208,7 @@ If the app closed during a transfer, it asks **Unfinished transfers** the next t
 
 ## Storage used by the cloud cache
 
-Thumbnails and temporary downloads use space on your device. Set the limit in **Settings** > **Cloud and storage** > **Cache size limit** (100 MB to 10 GB). **Clean up the cache** on the same page deletes old cached wallpapers. See the [Settings Reference](settings.md#cloud-storage).
+Thumbnails and temporary downloads use space on your device. Set the limit in **Settings** > **Cloud and storage** > **Cache size limit** (100 MB to 10 GB). **Clean up the cache** on the same page deletes old cached wallpapers, and **Clean up now** does it at once. See the [Settings Reference](settings.md#cloud-storage).
 
 ## Custom Repositories
 

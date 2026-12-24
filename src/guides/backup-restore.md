@@ -1,7 +1,7 @@
 ---
 icon: box-archive
 order: 18
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -23,7 +23,7 @@ Go to **Settings** > **Cloud and storage** > **Backup and restore**. There are t
 | **Playlists, tasks, alarms, settings, scenes, themes** | Included | Included |
 | **Avatars, sounds, shimeji, cut-ins** | Included, with their files | Included, with their files |
 | **Size** | Small | Can be very big |
-| **Automatic** | Yes, with **Keep the backup up to date** | No |
+| **Automatic** | No | No |
 
 ::: details 🖼️ Screenshot placeholder: `backup/01-backup-restore-page.png`
 The Backup & Restore page with the Cloud and Offline (ZIP) sections.
@@ -65,7 +65,9 @@ You need a connected, writable Google Drive. If you have none, tap **Connect**. 
 1. Under **Cloud backup**, select the library under **Back up to**.
 2. Tap **Back up to Cloud**, select the options, then tap **Back up**.
 
-To keep the cloud backup up to date automatically, turn on **Keep the backup up to date**.
+::: warning Back up by hand
+The **Keep the backup up to date** switch has no effect yet. Tap **Back up to Cloud** again after changes you want to keep.
+:::
 
 ### Restore
 
@@ -81,7 +83,8 @@ The app restores your playlists, tasks and settings. Subscribed wallpapers come 
 1. Under **ZIP backup**, tap **Save ZIP**.
 2. Select the options, then tap **Back up**.
 3. Wait until the app shows **Backup completed successfully!**
-4. Copy the ZIP file to a safe place, for example your computer or cloud storage.
+4. Find the ZIP file in your **Downloads** folder. If Android doesn't allow that, the app saves it in its own folder.
+5. Copy the ZIP file to a safe place, for example your computer or cloud storage.
 
 ::: tip
 The ZIP contains your local wallpaper files, so it can be big. Make sure you have enough free space.

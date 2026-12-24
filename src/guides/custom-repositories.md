@@ -1,7 +1,7 @@
 ---
 icon: magnifying-glass
 order: 17
-date: 2026-10-23
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -87,6 +87,8 @@ Tap a picture to open it. Swipe, or tap the arrows, to go to the next or previou
 - Its tags are listed by category. Tap a tag to search for it.
 - **Open the original page** opens the picture's page on the website.
 - **Download** adds it to your library.
+- **Save to Downloads** saves the original file to your phone's **Downloads** folder, without adding it to your library.
+- A badge at the top shows when the picture is already in your wallpapers, in your Cloud library, or still downloading. Tap it to read what it means.
 
 ## Download many pictures
 

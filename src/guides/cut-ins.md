@@ -1,7 +1,7 @@
 ---
 icon: bolt
 order: 13.7
-date: 2026-12-02
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -120,6 +120,10 @@ Whether cut-ins play over apps or on the wallpaper follows **Where they show** i
 ## Import cut-ins
 
 Tap **Import a zip** on the **Cut-ins** page. A zip can hold cut-ins made in Scrolla, or a pack of alert images: each image becomes a **Corner pop** cut-in, and a sound with the same file name goes into your Sounds library.
+
+## Export a cut-in
+
+Long-press a cut-in on the **Cut-ins** page and tap **Export to Downloads**. Scrolla saves it as a zip file that you can import on another phone.
 
 ## Backups
 

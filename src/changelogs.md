@@ -5,9 +5,39 @@ cover: /assets/images/cover3.jpg
 
 # Changelogs
 
-## **Version 3.0 (Beta)**
+## **Version 3.1 (Beta)**
 
-The 3.0 Beta is available on Google Play to Beta testers. Some users may not have access to it yet. The latest version is **3.0.8**. The [guides](guides/README.md) follow this version.
+The 3.1 Beta is available on Google Play to Beta testers. Some users may not have access to it yet. The latest version is **3.1.0**. The [guides](guides/README.md) follow this version.
+
+### 3.1.0
+
+- **Scheduled task timing**: choose **Alarm clock** so tasks start on time even while your phone sleeps, or keep **Normal**. See [Scheduled task timing](guides/tasks.md#scheduled-task-timing).
+- **More reliable schedules**: scheduled tasks no longer run hours or days early on some phones, a late task still runs, and the Tasks page warns you when **Alarms and reminders** is off.
+- **Task history**: a date filter, **Export history**, and new **Schedule** and **Reschedule** entries that show when tasks run next, in plain words. See [Task history](guides/tasks.md#task-history).
+- **Check for missing parts** now shows what it found and changes nothing until you confirm a fix for each wallpaper. See [Fix wallpapers with missing parts](guides/cloud-storage.md#missing-parts).
+- **Custom Repositories**: **Save to Downloads** saves the original file, and the viewer shows whether a picture is already in your wallpapers. See [Custom Repositories](guides/custom-repositories.md#look-at-a-picture).
+- **Resources**: the kinds of resources are now a list, with the **Storage** card on top. **Clean up now** empties old cached wallpapers at once.
+- **Developer mode**: the live wallpaper log, debug info and database export are hidden until you turn it on. See [Developer mode](guides/settings.md#developer-mode).
+- Error messages are in plain words.
+- Fixes:
+  - ZIP backups with letters outside plain English (accents, Japanese, emoji) restore again, including backups you made before.
+  - Deleting a cloud wallpaper tells you when Google Drive didn't delete it.
+  - **Switch every** also works for still images that don't scroll.
+  - Shuffle no longer shows the same wallpaper twice in a row when it starts over.
+  - **Switch on lock** and **Wait until it finishes** stay on in a playlist's own settings.
+  - Cached wallpapers are cleaned up at the age you set, and extra copies of downloads no longer fill your storage.
+  - You can subscribe to Pro again after a subscription ends.
+
+### 3.0.9
+
+- **Shimeji bursts**: long-press a shimeji and tap **Burst** to fill the screen with a **Rumble**, **Rain** or **Erupt**. See [Bursts](guides/shimeji.md#bursts).
+- **Hold position**: keep one shimeji, or all of them, in place. See [Long-press menu](guides/shimeji.md#long-press-menu).
+- **Moves**: turn single moves of a shimeji on or off. See [Moves](guides/shimeji.md#moves).
+- Shimeji run or fall in when they appear and run out when they leave, move more smoothly when you throw them, and can climb to the very top of the screen.
+- **Export to Downloads** for sounds, avatars, shimeji and cut-ins.
+- **Go to source** shows where a temporary wallpaper came from. See [Wallpaper actions](guides/managing-wallpapers.md#wallpaper-actions).
+- **Scrolla Pro** works on up to 5 devices per account, with a **Devices** page. See [Pro on up to 5 devices](guides/scrolla-pro.md#devices).
+- Fix: the fine-tune panel of the Scene Editor no longer crashes in landscape.
 
 ### 3.0.8
 
