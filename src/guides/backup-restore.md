@@ -23,7 +23,6 @@ Go to **Settings** > **Cloud and storage** > **Backup and restore**. There are t
 | **Playlists, tasks, alarms, settings, scenes, themes** | Included | Included |
 | **Avatars, sounds, shimeji, cut-ins** | Included, with their files | Included, with their files |
 | **Size** | Small | Can be very big |
-| **Automatic** | No | No |
 
 ::: details 🖼️ Screenshot placeholder: `backup/01-backup-restore-page.png`
 The Backup & Restore page with the Cloud and Offline (ZIP) sections.
@@ -64,10 +63,6 @@ You need a connected, writable Google Drive. If you have none, tap **Connect**. 
 
 1. Under **Cloud backup**, select the library under **Back up to**.
 2. Tap **Back up to Cloud**, select the options, then tap **Back up**.
-
-::: warning Back up by hand
-The **Keep the backup up to date** switch has no effect yet. Tap **Back up to Cloud** again after changes you want to keep.
-:::
 
 ### Restore
 
