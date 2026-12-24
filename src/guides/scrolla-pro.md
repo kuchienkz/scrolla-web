@@ -1,7 +1,7 @@
 ---
 icon: crown
 order: 21
-date: 2026-11-02
+date: 2026-12-24
 category:
   - Guides
 tag:
@@ -28,11 +28,13 @@ Scrolla is free. **Scrolla Pro** is an optional subscription for people who want
 - A dynamic playlist also counts as a playlist. The count covers all profiles (Home and Lock Screen).
 - Signing in is free and already gives you more playlist and task slots. Open your user profile and sign in with Google.
 
-## During the beta {#beta}
+## After the beta {#beta}
 
-While Scrolla is in beta, everyone gets **unlimited playlists, tasks and repositories** for free. Ads stay on. The Pro page and your user profile show **Free during the beta**.
+During the beta, everyone had unlimited playlists, tasks and repositories for free. Version **3.1.0** is the first stable release, so the limits in the table above now apply.
 
-You can still subscribe to Pro during the beta. Pro then removes the ads. When the stable version comes, the free beta slots end, and your Pro stays.
+- If you have more than your plan allows, the newest items above the limit are [locked](#locked-items). Nothing is deleted.
+- Sign in to get 5 playlists and 5 tasks for free.
+- If you subscribed to Pro during the beta, your Pro stays.
 
 ## Free Pro offers {#free-pro-offers}
 
@@ -118,7 +120,7 @@ A playlist with the Locked badge.
 
 **Does Pro unlock other features?** No. Pro removes ads and the slot limits. All other features are free for everyone.
 
-**I have free Pro but I still see ads.** Free Pro (the beta, a promotion or a gift) keeps the ads. Only a Pro subscription removes them.
+**I have free Pro but I still see ads.** Free Pro (a promotion or a gift) keeps the ads. Only a Pro subscription removes them.
 
 **I paid but I still see ads.** Check that you are signed in with the account you bought Pro with, and that the phone was online at least once since. If the app says **Pro is off on this device**, your 5 device spots are full: see [Pro on up to 5 devices](#devices). Otherwise tap **Restore purchases**. If it still does not work, email **wahyupamengas.developer@gmail.com**.
 

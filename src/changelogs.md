@@ -5,12 +5,13 @@ cover: /assets/images/cover3.jpg
 
 # Changelogs
 
-## **Version 3.1 (Beta)**
+## **Version 3.1**
 
-The 3.1 Beta is available on Google Play to Beta testers. Some users may not have access to it yet. The latest version is **3.1.0**. The [guides](guides/README.md) follow this version.
+Version 3 is out of beta. The latest version is **3.1.0**, on Google Play. The [guides](guides/README.md) follow this version.
 
 ### 3.1.0
 
+- **Out of beta**: 3.1.0 is the first stable version 3 release. The free unlimited playlists, tasks and repositories of the beta end, and the [free limits](guides/scrolla-pro.md#what-pro-includes) apply. Items above your limit are locked, not deleted. See [After the beta](guides/scrolla-pro.md#beta).
 - **Scheduled task timing**: choose **Alarm clock** so tasks start on time even while your phone sleeps, or keep **Normal**. See [Scheduled task timing](guides/tasks.md#scheduled-task-timing).
 - **More reliable schedules**: scheduled tasks no longer run hours or days early on some phones, a late task still runs, and the Tasks page warns you when **Alarms and reminders** is off.
 - **Task history**: a date filter, **Export history**, and new **Schedule** and **Reschedule** entries that show when tasks run next, in plain words. See [Task history](guides/tasks.md#task-history).
@@ -60,7 +61,7 @@ The 3.1 Beta is available on Google Play to Beta testers. Some users may not hav
 - **Text and variables**: any text in your own font, size, color, shadow and outline, with live values such as the time, the date, the battery level, the volume and the network. The digital clock is now a text component; your clocks keep their look. See [Text and variables](guides/scenes.md#text) and [Variables](guides/variables.md).
 - **Presets**: add a ready-made **Clock**, **Clock and date** or **Battery**, or save a layer as your own preset. See [Presets](guides/scenes.md#presets).
 - **Replace groups**: a wallpaper's own components can hide the profile scene's components of the same group, for example its own clock instead of the profile clock. See [Replace groups](guides/scenes.md#replace-groups).
-- **Scrolla Pro**: an optional subscription without ads and with unlimited playlists and tasks. During the beta, playlists and tasks are unlimited for everyone. See [Scrolla Pro](guides/scrolla-pro.md).
+- **Scrolla Pro**: an optional subscription without ads and with unlimited playlists and tasks. See [Scrolla Pro](guides/scrolla-pro.md).
 - **Themes**: built-in and custom app themes per profile, a second theme for dark mode, and pictures or your wallpaper behind the pages. See [App Themes](guides/themes.md).
 - **Home Screen Widget** and a **Next wallpaper** Quick Settings tile. See [Home Screen Widget](guides/home-screen-widget.md).
 - **Custom Repositories**: search and download from public wallpaper APIs. See [Custom Repositories](guides/custom-repositories.md).

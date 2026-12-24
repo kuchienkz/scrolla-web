@@ -7,7 +7,7 @@ dir:
 
 # Guides
 
-Step-by-step tutorials for **Scrolla Wallpaper**. They follow the **3.1 Beta** release on Google Play (version 3.1.0). If this is your first time, start with **Quick start**.
+Step-by-step tutorials for **Scrolla Wallpaper**. They follow version **3.1.0** on Google Play. If this is your first time, start with **Quick start**.
 
 ## Getting started
 

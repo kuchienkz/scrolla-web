@@ -24,7 +24,7 @@ export const makeConfig = ({ base, hostname }: SiteTarget) =>
 
     // VuePress does not prefix head links with base, so add it here.
     head: [
-      // Matches the Beta banner at the top of the page.
+      // The brand yellow.
       ["meta", { name: "theme-color", content: "#ffd60a" }],
       ["link", { rel: "icon", href: `${base}favicon.ico` }],
       ["link", { rel: "apple-touch-icon", href: `${base}logo.png` }],

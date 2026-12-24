@@ -126,7 +126,7 @@ Alarms need notifications, **Alarms and reminders** and, for the alarm screen, f
 
 ## Report a bug
 
-This app is still in development. When you are signed in, send a report in the app:
+When you are signed in, send a report in the app:
 
 1. Open your **Account** (tap your picture at the top of **Settings**).
 2. Under **Support**, tap **Bug reports**, then **Report a Bug**.

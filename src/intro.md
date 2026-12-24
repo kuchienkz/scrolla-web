@@ -60,7 +60,3 @@ Import with tags from metadata files, find duplicates, search and filter by tags
 **GOOGLE DRIVE AND BACKUP**
 
 Keep big collections in your Google Drive and use them on all your devices. Search public wallpaper APIs with [Custom Repositories](guides/custom-repositories.md). Back up your setup to the cloud or to a ZIP file. [Learn more](guides/cloud-storage.md)
-
-## ⚠️ Beta warning
-
-This guide describes the **Beta release** on Google Play. Some users may not have access to it yet. The app is still in development, and bugs can happen.
