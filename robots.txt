@@ -1,4 +1,0 @@
-User-agent:*
-Disallow:
-
-Sitemap: https://kuchienkz.github.io/scrolla-web/sitemap.xml
