@@ -1,7 +1,7 @@
 {
   "hosting": {
     "public": "src/.vuepress/dist",
-    "predeploy": ["npm run docs:build:firebase"],
+    "predeploy": ["npm run docs:build"],
     "ignore": ["firebase.json", "**/.*"],
     "cleanUrls": false,
     "redirects": [

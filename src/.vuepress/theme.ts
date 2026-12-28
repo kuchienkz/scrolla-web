@@ -2,13 +2,15 @@ import { hopeTheme } from "vuepress-theme-hope";
 import { enNavbar } from "./navbar/index.js";
 import { enSidebar } from "./sidebar/index.js";
 
-// hostname: origin for the sitemap and SEO tags. siteUrl: hostname plus base.
-export const makeTheme = (hostname: string, siteUrl: string) => hopeTheme({
+// Origin for the sitemap and SEO tags.
+const hostname = "https://scrolla-live-wallpaper.web.app";
+
+export default hopeTheme({
   hostname,
 
   author: {
     name: "Kuchienkz",
-    url: siteUrl,
+    url: hostname,
   },
 
   logo: "/logo.png",
