@@ -1,7 +1,7 @@
 ---
 icon: life-ring
 order: 20
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -35,6 +35,13 @@ tag:
 ## The scroll is too fast or too slow
 
 Change **Speed (pixels per second)** in the Loop animation. See [Animations](animations.md#single-axis-scroll-settings).
+
+## I can't drag or zoom the wallpaper, or it moves when I don't want it to
+
+- Open **Controls** in the wallpaper's settings and check **Enable controls** and **Pan and zoom**. With **Automatic**, still pictures that scroll can't be dragged: select **On**. See [Controls](wallpaper-settings.md#wallpaper-controls).
+- If the wallpaper moves with your phone, turn off **Motion control** and **Roll to scroll** on the same page.
+- **Motion control** and **Roll to scroll** need a picture that is larger than the screen.
+- One wallpaper can have its own settings. They go before the default ones. See [Where settings apply](wallpaper-settings.md#where-settings-apply).
 
 ## My shimeji block a game or an app
 
@@ -74,6 +81,7 @@ Some phones stop live wallpapers after a restart, or stop apps in the background
 ## The phone gets warm or the battery drains fast
 
 - Lower **Frame rate limit** to **30 FPS · Balanced** or **15 FPS · Battery saver**.
+- Turn off **Motion control** in [Controls](wallpaper-settings.md#phone-motion).
 - Turn off **Preload videos**.
 - Lower **Preload next wallpapers**.
 - Use images instead of videos, or use the **Static** loop for very big images.
@@ -102,7 +110,7 @@ They have the **NSFW** tag. Change **Settings** > **Appearance and content** > *
 ## Cloud wallpapers do not download
 
 - Check your network. If **Network for transfers** is **Wi-Fi only**, transfers wait for Wi-Fi.
-- Open **Libraries and sources**. If the drive shows **Sign-in needed** or **Sign-in expired**, tap **Sign in again**.
+- Open **Libraries and sources**. If the drive shows **Sign-in needed** or **Sign-in expired**, tap **Sign in again**. If the browser gets stuck, tap **Try another way**.
 - Open **Transfer history** > **Log** to see failed transfers.
 
 ## An alarm does not ring, or rings late
@@ -122,7 +130,7 @@ Alarms need notifications, **Alarms and reminders** and, for the alarm screen, f
 - Lower **Cache size limit** in **Settings** > **Cloud and storage**.
 - Set **Clean up the cache** to a small number of days, or tap **Clean up now**.
 - Use **Clear cache** on wallpapers you do not use often.
-- Move wallpapers to the cloud with **Move to Cloud**, then **Remove from phone** the ones you do not need offline.
+- Move wallpapers to the cloud with **Move to Cloud**, then **Remove from device** the ones you do not need offline.
 
 ## Report a bug
 

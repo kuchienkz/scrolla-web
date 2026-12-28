@@ -1,7 +1,7 @@
 ---
 icon: film
 order: 10
-date: 2026-10-23
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -48,7 +48,7 @@ The Animations editor in Manual mode, on the Loop tab.
 | Type | What it does |
 |---|---|
 | **Single Axis Scroll** | Moves the wallpaper from a start position to a finish position. This is the classic Scrolla scroll. |
-| **Static** | The wallpaper does not move. |
+| **Static** | The wallpaper does not move on its own. |
 | **Panorama360** | Shows a 3D panorama. Use it for wallpapers with **3D picture** turned on. |
 
 ### Single Axis Scroll settings
@@ -73,11 +73,6 @@ The default scroll goes from **Top left** to **Bottom right**. With **Fill** scr
 
 - **Go back and forth**: when the scroll reaches the end, it goes back to the start. If this is off, it jumps back to the start.
 
-**Pan and zoom**:
-
-- **Allow pan and zoom**: lets you drag and pinch the wallpaper on your home screen while it scrolls. It is on by default for GIFs, animated WebP and videos. The wallpaper follows your fingers smoothly.
-- **Move back after (seconds)** and **Move back over (seconds)**: after you stop touching it, the wallpaper waits, then moves back smoothly.
-
 ::: tip Make the scroll slower or faster
 Change **Speed (pixels per second)**. A lower number is slower. Try values between 20 and 100.
 :::
@@ -90,10 +85,9 @@ Change **Speed (pixels per second)**. A lower number is slower. Try values betwe
 - **No limit**: the wallpaper does not end on its own.
 - **Custom duration**: the wallpaper ends after **Max duration (seconds)**.
 
-**Pan and zoom**:
-
-- **Allow pan and zoom**: drag and pinch the wallpaper on your home screen.
-- **Move back on its own**: after you stop touching it, the wallpaper moves back to its starting position.
+::: info Looking for pan and zoom?
+Dragging, pinching and moving back are no longer part of the loop. They are on their own page now: see [Controls](wallpaper-settings.md#wallpaper-controls).
+:::
 
 ## Exit
 

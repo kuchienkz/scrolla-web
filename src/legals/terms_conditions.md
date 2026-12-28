@@ -1,6 +1,6 @@
 ---
 icon: pen-to-square
-date: 2026-10-29
+date: 2026-12-28
 category:
   - Legal
 tag:
@@ -10,7 +10,7 @@ tag:
 
 # Terms and Conditions
 
-**Last updated: December 9, 2026**
+**Last updated: December 28, 2026**
 
 These Terms and Conditions (the "Terms") are an agreement between you and **Kuchienkz** ("I", "me", "the developer") about your use of the **Scrolla Wallpaper** app for Android (the "App"). By installing or using the App, you agree to these Terms and to the [Privacy Policy](privacy_policy.md). If you do not agree, do not use the App.
 
@@ -59,9 +59,9 @@ You can use the App without an account. If you sign in with Google, you must kee
 - Without Pro, items above the free limits are locked, not deleted. See [Scrolla Pro](../guides/scrolla-pro.md#locked-items).
 - Features may change over time. If I remove a paid feature that you bought, I will try to offer a fair replacement or a refund where the law requires it.
 
-## 7. Beta software
+## 7. Active development
 
-The App is under active development, and some versions are offered as a **Beta** through Google Play. Beta versions may have bugs, change features, or lose data. **Back up your data regularly.** You can report bugs by email.
+The App is under active development. A version may have bugs, change features, or lose data. **Back up your data regularly.** You can report bugs by email.
 
 ## 8. Internet, data costs and device
 

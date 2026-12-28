@@ -7,11 +7,32 @@ cover: /assets/images/cover3.jpg
 
 ## **Version 3.1**
 
-Version 3 is out of beta. The latest version is **3.1.0**, on Google Play. The [guides](guides/README.md) follow this version.
+The latest version is **3.1.1**, on Google Play. The [guides](guides/README.md) follow this version.
+
+### 3.1.1
+
+- **Controls**: pan and zoom, phone motion and moving back have their own page in the wallpaper settings, with one switch to turn them all off. Your old settings move over. See [Controls](guides/wallpaper-settings.md#wallpaper-controls).
+- **Phone motion for flat wallpapers**: turn or tip your phone to shift the picture with **Motion control**, or lean it to one side with **Roll to scroll**. See [Phone motion](guides/wallpaper-settings.md#phone-motion).
+- **New look**: Scrolla has its own icons and an animated bottom bar. Pick from four styles of each. See [Interface style](guides/themes.md#interface-style).
+- **New built-in wallpapers**: a moving day sky while wallpapers load, and a night sky when there is nothing to play. They are sharp on every screen.
+- **Look-alikes**: a **Finer scan** leaves out variants, the app warns you before you delete one, and you can open and compare the copies full screen. See [Find look-alikes](guides/cloud-storage.md#look-alikes).
+- **Duplicate check**: shows your picture and the new one side by side. See [Duplicate check](guides/importing-wallpapers.md#duplicate-check).
+- **Open with…** opens a wallpaper in another app. See [Wallpaper actions](guides/managing-wallpapers.md#wallpaper-actions).
+- **Google Drive**: you can cancel an upload, and **Try another way** helps when the sign-in gets stuck in the browser. See [Cloud Storage](guides/cloud-storage.md).
+- **Custom Repositories**: the download list shows the newest first, with real progress and speed. See [Follow your downloads](guides/custom-repositories.md#follow-your-downloads).
+- Temporary wallpapers are hidden in your library until you turn them on in the filter.
+- Video previews remember whether you turned the sound on, until you close the app.
+- Custom settings of a wallpaper start as a copy of the settings it uses now.
+- Labels such as **Save to phone** now say "device".
+- Fixes:
+  - Tags you change on a cloud wallpaper stay when the wallpaper updates.
+  - The import no longer drops a picture that only looks like another one.
+  - The **Base Color** of your default wallpaper settings shows on the wallpaper. It was always gray before.
+  - Pages, lists and the alarm screen stay clear of the system bars, also in landscape.
 
 ### 3.1.0
 
-- **Out of beta**: 3.1.0 is the first stable version 3 release. The free unlimited playlists, tasks and repositories of the beta end, and the [free limits](guides/scrolla-pro.md#what-pro-includes) apply. Items above your limit are locked, not deleted. See [After the beta](guides/scrolla-pro.md#beta).
+- **Free limits**: the [limits of the free plan](guides/scrolla-pro.md#what-pro-includes) for playlists, tasks and repositories now apply. Items above your limit are locked, not deleted. See [Locked items](guides/scrolla-pro.md#locked-items).
 - **Scheduled task timing**: choose **Alarm clock** so tasks start on time even while your phone sleeps, or keep **Normal**. See [Scheduled task timing](guides/tasks.md#scheduled-task-timing).
 - **More reliable schedules**: scheduled tasks no longer run hours or days early on some phones, a late task still runs, and the Tasks page warns you when **Alarms and reminders** is off.
 - **Task history**: a date filter, **Export history**, and new **Schedule** and **Reschedule** entries that show when tasks run next, in plain words. See [Task history](guides/tasks.md#task-history).

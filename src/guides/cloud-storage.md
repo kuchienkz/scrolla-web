@@ -1,7 +1,7 @@
 ---
 icon: cloud
 order: 16
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -33,7 +33,7 @@ Connect your Google Drive to:
 1. Go to **Settings** > **Cloud and storage** > **Libraries and sources**.
 2. Tap **Add** (the **+** button), then tap **Google Drive library**.
 3. Tap **Sign in with Google** and sign in. Allow access to Google Drive.
-4. When you see **Signed in**, tap **Next**.
+4. When you see **Signed in**, tap **Next**. If the browser gets stuck, go back to Scrolla and tap **Try another way**.
 5. Enter the **Folder** in your Drive, for example `scrolla-wp`. If the folder does not exist, the app creates it.
 6. Check the summary and tap **Save**.
 
@@ -65,18 +65,20 @@ For big collections, create an index first. See [Maintenance](#maintenance). The
 
 A progress sheet shows the upload. When it finishes, an **Upload report** shows how many wallpapers were migrated, how many failed, and the elapsed time. Tap **Retry failed** to try the failed ones again.
 
+To stop, tap **Cancel** on the progress sheet or in the notification. Wallpapers that are already uploaded stay in the cloud. The others stay on your device.
+
 ## Use cloud wallpapers on your device
 
 | Action | Result |
 |---|---|
 | **Subscribe** | Downloads the wallpaper and keeps it. It stays linked to the cloud. You can add it to playlists. |
-| **Remove from phone** | Removes the downloaded copy from your device. The cloud copy stays. |
-| **Refresh from Cloud** | Downloads the newest tags and settings of a subscribed wallpaper. |
-| **Move to phone** | Downloads the wallpaper and turns it into a normal local wallpaper. |
+| **Remove from device** | Removes the downloaded copy from your device. The cloud copy stays. |
+| **Refresh from Cloud** | Downloads the newest tags and settings of a subscribed wallpaper. Tags you changed on this device stay as you set them. |
+| **Move to device** | Downloads the wallpaper and turns it into a normal local wallpaper. |
 
 You can also add cloud wallpapers directly to a playlist. The app subscribes them for you.
 
-On **Save to phone**, the **Tags** option **Replace tags on this phone** replaces your local tags with the tags from the cloud.
+On **Save to device**, the **Tags** option **Replace tags on this device** replaces your local tags with the tags from the cloud.
 
 ## Change a cloud wallpaper's settings or scene {#change-cloud-wallpapers}
 
@@ -130,8 +132,8 @@ Open **Libraries and sources** and tap the drive.
 - **Sign in again**: sign in again. Use it when the app shows **Sign-in needed** or **Sign-in expired**.
 - **Change folder**: change the folder in your Drive.
 - **Remove**: disconnect the drive. Select what happens to subscribed wallpapers:
-  - **Keep them as phone wallpapers**: keep them on your device as normal wallpapers.
-  - **Remove them from the phone**: delete the downloaded copies.
+  - **Keep them on the device**: they become normal wallpapers.
+  - **Remove them from the device**: delete the downloaded copies.
 
   Temporary (Ephemeral) wallpapers of [Dynamic Playlists](dynamic-playlists.md) from this drive are always deleted.
 
@@ -140,8 +142,21 @@ Open **Libraries and sources** and tap the drive.
 | Tool | What it does |
 |---|---|
 | **Scan** / **Scan again** | Downloads the details of all cloud wallpapers to your device. Search, sorting and paging become faster and work offline. Run **Scan again** after you add wallpapers from another device. |
-| **Find look-alikes** | Finds wallpapers that look the same. Needs an index. For each set, tap **Keep best** to keep the best quality copy, or **Leave as is**. You can also delete single copies. |
+| **Find look-alikes** | Finds wallpapers that look the same. Scan the library first. See [Find look-alikes](#look-alikes). |
 | **Check for missing parts** | Finds wallpapers on the cloud that miss their file, preview, or tags and settings, and helps you fix them. See [Fix wallpapers with missing parts](#missing-parts). |
+
+### Find look-alikes {#look-alikes}
+
+The page shows wallpapers that look alike in groups. Choose how strict the search is:
+
+| Scan | What it finds |
+|---|---|
+| **Perceptual scan** | Wallpapers with the same overall look. Variants with small changes can show up too. |
+| **Finer scan** | Also compares details and colors, and leaves out variants. |
+
+Tap a copy to see it full screen, then swipe through its group. Each copy lists its size, tags and other details. Details in gray are the same for every copy.
+
+For each group, tap **Keep best** to keep the best quality copy, or **Leave as is**. You can also delete single copies. If a group says **May be variants**, compare the pictures before you delete any.
 
 ::: warning
 Deleting a duplicate from the cloud deletes the file from your Google Drive. You cannot undo this.
@@ -159,7 +174,7 @@ An upload that stopped halfway can leave a wallpaper incomplete. To fix it:
 |---|---|---|
 | **Make a new preview** | The preview is missing. | Builds the preview from the wallpaper file. |
 | **Add tags and settings** | The tags and settings are missing. | Opens the editor. Choose **Safe** or **Sensitive** before you save. Sensitive wallpapers follow your **Sensitive content** setting. |
-| **Pick a new file** | The wallpaper file is missing. | Replaces it with a file from your phone. Tags and settings stay if they are still there. |
+| **Pick a new file** | The wallpaper file is missing. | Replaces it with a file from your device. Tags and settings stay if they are still there. |
 | **Delete what's left** | Always | Deletes the remaining parts from your Google Drive. If the wallpaper file is still there, this deletes the wallpaper itself. The app asks first. You cannot undo this. |
 | **Leave for now** | Always | Changes nothing. The wallpaper shows up again at the next check. |
 

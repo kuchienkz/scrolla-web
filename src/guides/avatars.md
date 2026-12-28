@@ -1,7 +1,7 @@
 ---
 icon: person
 order: 11.7
-date: 2026-11-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -50,7 +50,7 @@ Select the avatar and tap **Style**. Under **Model**, tap **Choose a model**.
 
 | Group | Settings |
 |---|---|
-| **Model** | The `.vrm` model. **Not on this phone** means the file is missing: import it again. |
+| **Model** | The `.vrm` model. **Not on this device** means the file is missing: import it again. |
 | **Motion set** | The motions the avatar plays and when. See [Motion sets](#motion-sets). |
 | **Camera** | **Full body**, **Upper body** or **Face**, then **Turn**, **Tilt**, **Zoom** and **Field of view**. **Keep inside the box** cuts off any part of the model that reaches past its box. It's off by default, so a turn, a zoom or a wide motion can go past the box. |
 | **Light** | **Light from the side**, **Light from above**, **Brightness**, **Shadow lightness**, the light color, and **Outline**. |

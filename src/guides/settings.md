@@ -1,7 +1,7 @@
 ---
 icon: gear
 order: 19
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -12,6 +12,8 @@ tag:
 # Settings Reference
 
 Tap **Settings** in the bottom bar to open **Settings**. **Live wallpaper** is at the top. Below it, the settings are grouped into pages. This page explains each one.
+
+To find a setting by name, tap the search button at the top (**Search settings**).
 
 ::: details 🖼️ Screenshot placeholder: `settings/01-preferences.png`
 The Settings page with the Live wallpaper section and the list of settings pages.
@@ -49,7 +51,7 @@ On Android 10 and newer, the app can only read the Wi-Fi name when **Location (G
 
 ### Wallpapers
 
-- **Default wallpaper settings**: Screen Fit, Base Color, Pre-Transform, Animations, Audio and 3D settings for all wallpapers. See [Wallpaper Settings](wallpaper-settings.md).
+- **Default wallpaper settings**: Screen Fit, Base Color, Pre-Transform, Animations, [Controls](wallpaper-settings.md#wallpaper-controls), Audio and 3D settings for all wallpapers. See [Wallpaper Settings](wallpaper-settings.md).
 - **Scene**: layers, clock, audio visualizer and shapes around your wallpapers, for the profile you are editing. See [Scenes](scenes.md).
 - **Multiple scenes**: what shows when a wallpaper has its own scene, a playlist scene and a custom scene in the playlist. **Override** shows one of them. **Stack** shows all of them, one on top of the other. See [Multiple scenes](scenes.md#multiple-scenes).
 - **Loading wallpaper** and **Fallback wallpaper**: what shows while wallpapers are being prepared, and when no wallpaper is available. See [Wallpaper Settings](wallpaper-settings.md#loading-and-fallback-wallpapers).
@@ -121,7 +123,7 @@ Only for signed-in users. **Maximum compatibility (experimental)** changes how [
 
 ### Appearance
 
-- **Theme**: the colors of the app, per profile. See [App Themes](themes.md).
+- **Theme**: the colors of the app, per profile, and the style of its navigation bar and icons. See [App Themes](themes.md).
 - **Home screen widget**: colors, opacity and wallpaper tags of the widget. See [Home Screen Widget](home-screen-widget.md).
 
 ### Content

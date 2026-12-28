@@ -19,7 +19,7 @@ Scroll images in any direction. Add enter and exit animations such as fade, slid
 
 **IMAGES, VIDEOS AND 360° PANORAMAS**
 
-Use images, animated GIFs, videos and 3D panoramas with gyroscope and touch control. Video wallpapers can play their sound. [Learn more](guides/wallpaper-settings.md)
+Use images, animated GIFs, videos and 3D panoramas with gyroscope and touch control. Flat pictures can follow your phone too. Video wallpapers can play their sound. [Learn more](guides/wallpaper-settings.md)
 
 **SCENES: CLOCK, AUDIO VISUALIZER AND SHAPES**
 

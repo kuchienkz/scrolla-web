@@ -1,7 +1,7 @@
 ---
 icon: box-archive
 order: 18
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -18,7 +18,7 @@ Go to **Settings** > **Cloud and storage** > **Backup and restore**. There are t
 | | Cloud backup | Offline backup (ZIP) |
 |---|---|---|
 | **Where** | Your connected Google Drive | A ZIP file on your device |
-| **Wallpapers on this phone** | Those used by playlists are uploaded to the drive | Included, with their files |
+| **Wallpapers on this device** | Those used by playlists are uploaded to the drive | Included, with their files |
 | **Subscribed cloud wallpapers** | As links; they download again from their drive | As links; they download again from their drive |
 | **Playlists, tasks, alarms, settings, scenes, themes** | Included | Included |
 | **Avatars, sounds, shimeji, cut-ins** | Included, with their files | Included, with their files |
@@ -32,7 +32,7 @@ The Backup & Restore page with the Cloud and Offline (ZIP) sections.
 
 - Your playlists (with their folders and in-playlist changes), tasks, profiles and settings.
 - Your [scenes](scenes.md), custom [themes](themes.md) and [Custom Repositories](custom-repositories.md) (without their keys).
-- **Wallpapers on this phone**: the files, tags, settings and wallpaper scene.
+- **Wallpapers on this device**: the files, tags, settings and wallpaper scene.
 - Your [avatar](avatars.md) models and motions that you imported, your motion sets, and the settings of the **Try motions** page.
 - Your [alarms](alarms.md) with their looks, and your imported sounds.
 - Your [shimeji](shimeji.md) and [cut-ins](cut-ins.md), with their images and sounds.
@@ -50,7 +50,7 @@ Not in a backup:
 
 When you tap **Back up to Cloud** or **Save ZIP**, the app asks what to include:
 
-- **Wallpapers on this phone**: in a ZIP, their media, settings and scene. In a cloud backup, the ones that playlists use are uploaded to the drive.
+- **Wallpapers on this device**: in a ZIP, their media, settings and scene. In a cloud backup, the ones that playlists use are uploaded to the drive.
 - **Subscribed wallpapers**: links only. They download again from their drive.
 
 Tap **Back up** to start.

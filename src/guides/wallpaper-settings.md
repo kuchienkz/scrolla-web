@@ -1,7 +1,7 @@
 ---
 icon: sliders
 order: 9
-date: 2026-10-23
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -11,7 +11,7 @@ tag:
 
 # Wallpaper Settings
 
-Wallpaper settings control **how a wallpaper looks** on your screen: its size, background color, position and animation.
+Wallpaper settings control **how a wallpaper looks** on your screen: its size, background color, position and animation, and how you can move it.
 
 ## Where settings apply {#where-settings-apply}
 
@@ -20,6 +20,8 @@ You can set wallpaper settings in three places. When a wallpaper plays, the app 
 1. **One wallpaper in one playlist** (most specific). Open the playlist, long-press the wallpaper, tap **Custom settings**, then turn on **Custom animation settings** and tap **Save**. These settings apply only when the wallpaper plays from that playlist.
 2. **One wallpaper everywhere**. In the wallpaper editor, turn on **Use custom settings**.
 3. **All wallpapers** (default). Go to **Settings** > **Playback** > **Default wallpaper settings**.
+
+When you turn on custom settings for a wallpaper, they start as a copy of the settings it uses now, so you only change what you want.
 
 If no settings exist at any level, the app uses built-in defaults: **Fill** screen fit and a slow scroll.
 
@@ -32,7 +34,7 @@ A cloud wallpaper comes with settings from the cloud. When you change them on st
 :::
 
 ::: details 🖼️ Screenshot placeholder: `wallpaper-settings/01-wallpaper-settings-section.png`
-The Wallpaper Settings section with Base Color, Screen Fit, Pre-Transform, Animations and Audio.
+The Wallpaper Settings section with Base Color, Screen Fit, Pre-Transform, Animations, Controls and Audio.
 :::
 
 ## Base Color
@@ -95,6 +97,49 @@ When you edit the **default** settings, there is no specific wallpaper. Tap **Ch
 
 Tap **Animations** to set the Enter, Loop and Exit behavior. See [Animations](animations.md).
 
+## Controls {#wallpaper-controls}
+
+Tap **Controls** to choose how you can move a wallpaper by touch or by moving your phone. Controls apply to flat wallpapers. 3D pictures have their own, in [3D picture settings](#panorama).
+
+**Enable controls** turns all of them on or off. If you turn it off, the app keeps your other choices for later. To make one wallpaper stand still under your fingers, give it [its own settings](#where-settings-apply) and turn this off there.
+
+### Pan and zoom
+
+Drag and pinch the wallpaper on your home screen.
+
+| Option | Result |
+|---|---|
+| **Automatic** | On, except for still pictures that scroll. This is the default. |
+| **On** | Always on, also while a still picture scrolls. |
+| **Off** | Always off. |
+
+### Phone motion {#phone-motion}
+
+Both settings are off until you turn them on. The picture must be larger than the screen.
+
+| Setting | What it does |
+|---|---|
+| **Motion control** | Turn or tip your phone to shift the wallpaper. It stops when you stop, or at the edge of the picture. Set the **Motion sensitivity**. This uses more battery. |
+| **Roll to scroll** | Lean your phone to one side to scroll that way. Leaning further scrolls faster. Hold the phone level to stop. |
+
+**Roll to scroll** has three more settings:
+
+- **Roll angle**: scrolling starts at the first angle and reaches full speed at the second.
+- **Hold before it scrolls**: how long you lean the phone before the scroll starts.
+- **Scroll speed**: the full speed.
+
+### Moving back
+
+After you drag, zoom or roll a wallpaper, it can glide back to where it was.
+
+- **Move back on its own**: turns this on or off. Wallpapers that scroll always move back.
+- **Move back after (seconds)**: how long the wallpaper waits.
+- **Move back over (seconds)**: how long the glide takes.
+
+::: info Updating from an older version
+Pan and zoom and moving back were part of the loop animation before 3.1.1. The app moves your settings for you. If your [automatic rules](animations.md#automatic-rules-iftt) had different pan and zoom settings, one set now applies to all of them, so check this page once.
+:::
+
 ## Audio {#audio}
 
 Video wallpapers can play their sound. Tap **Audio** in a Wallpaper Settings section. The settings apply to video wallpapers only.
@@ -119,14 +164,14 @@ Two special wallpapers fill the gaps. Find them in **Settings** > **Playback**, 
 | **Loading wallpaper** | While wallpapers are being prepared. |
 | **Fallback wallpaper** | When no wallpaper is available. |
 
-Both are **Built-in** at first. Tap one to change it:
+Both are **Built-in** at first: a moving sky over mountains, by day while wallpapers load and by night when there is nothing to play. Tap one to change it:
 
 - **Choose media** / **Change media**: an image or a video of up to 10 MB. **Use built-in** goes back to the default.
 - **Placement**: **Keep aspect ratio** (off stretches the media to the screen), **Fit** (**Fill** or **Fit inside**) and **Align** (also the start of the scroll).
 - **Animations**: Enter, Loop and Exit, as in [Animations](animations.md). Automatic (IFTT) rules are not available here.
 - **Reset placement and animation** goes back to the defaults.
 
-## 3D Renderer Settings
+## 3D picture settings {#panorama}
 
 These settings are for wallpapers that use **3D picture** (360° panoramas). To use 3D rendering, turn on **3D picture** for the wallpaper in the wallpaper editor.
 
@@ -134,7 +179,7 @@ These settings are for wallpapers that use **3D picture** (360° panoramas). To 
 |---|---|
 | **Shape** | **Sphere (360° × 180°)** for full spherical panoramas. **Cylinder (360° panorama)** for wide horizontal panoramas. |
 | **Turn by itself** | The view turns slowly around 360°. Select the **Direction**: **Left → right** or **Right → left**. |
-| **Motion control** | Look around by moving your phone. Not available while Auto-Panning is on. |
+| **Motion control** | Look around by moving your phone. Not available while **Turn by itself** is on. |
 | **Touch to look around** | Drag with your finger to look around. |
 
 The settings in **Default wallpaper settings** apply to all 3D wallpapers. You can change them for one wallpaper or one playlist, the same as other settings.

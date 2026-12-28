@@ -1,7 +1,7 @@
 ---
 icon: palette
 order: 15
-date: 2026-10-23
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -29,6 +29,15 @@ New installations use a light theme for the **Home** profile and a dark theme fo
 
 Turn on **Follow system dark mode** to use a second theme while your phone is in dark mode. Then select the **Theme in dark mode**.
 
+## Interface style {#interface-style}
+
+Below the themes, under **Interface style**, pick how the app's bars and icons look:
+
+- **Navigation bar**: **Logo tile** (default), **Floating capsule**, **Docked angled** or **Minimal rail**.
+- **Icon style**: **Logo lines** (default), **Viewfinder**, **Duotone line** or **Modular solid**.
+
+A custom theme can set its own style. While you use such a theme, it goes before your choice here.
+
 ## Make your own theme
 
 Tap **New theme**, or open the menu of a theme and tap **Duplicate and edit**. Built-in themes cannot be changed, but you can duplicate them.
@@ -45,6 +54,10 @@ The **Preview** at the top shows real buttons, panels and text with your colors.
 | **Seed from a wallpaper** | Takes the seed color from a library wallpaper. |
 | **Style** | How the other colors are made from the seed, for example **Tonal (default)**, **Vibrant** or **Monochrome**. |
 | **Contrast** | **Normal**, **More** or **High**. |
+
+### Interface style
+
+Pick a **Navigation bar** and an **Icon style** for this theme, or keep **Use app default** to follow your choice on the Theme page.
 
 ### Background
 

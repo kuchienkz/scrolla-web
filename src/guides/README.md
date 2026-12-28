@@ -7,7 +7,7 @@ dir:
 
 # Guides
 
-Step-by-step tutorials for **Scrolla Wallpaper**. They follow version **3.1.0** on Google Play. If this is your first time, start with **Quick start**.
+Step-by-step tutorials for **Scrolla Wallpaper**. They follow version **3.1.1** on Google Play. If this is your first time, start with **Quick start**.
 
 ## Getting started
 
@@ -28,7 +28,7 @@ Step-by-step tutorials for **Scrolla Wallpaper**. They follow version **3.1.0** 
 
 ## Make it look right
 
-- [Wallpaper Settings](wallpaper-settings.md): Screen Fit, Base Color, Pre-Transform, 3D and where settings apply.
+- [Wallpaper Settings](wallpaper-settings.md): Screen Fit, Base Color, Pre-Transform, controls, 3D and where settings apply.
 - [Animations](animations.md): Enter, Loop and Exit animations, and automatic IFTT rules.
 - [Scenes (Text, Clock, Visualizer, Shapes)](scenes.md): put text with live values (time, date, battery), music bars and shapes on your wallpaper; playlist scenes, presets and replace groups.
 - [Variables](variables.md): live values in text (time, date, battery, volume, network), their options and time formats.

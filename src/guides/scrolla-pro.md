@@ -1,7 +1,7 @@
 ---
 icon: crown
 order: 21
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -27,14 +27,6 @@ Scrolla is free. **Scrolla Pro** is an optional subscription for people who want
 
 - A dynamic playlist also counts as a playlist. The count covers all profiles (Home and Lock Screen).
 - Signing in is free and already gives you more playlist and task slots. Open your user profile and sign in with Google.
-
-## After the beta {#beta}
-
-During the beta, everyone had unlimited playlists, tasks and repositories for free. Version **3.1.0** is the first stable release, so the limits in the table above now apply.
-
-- If you have more than your plan allows, the newest items above the limit are [locked](#locked-items). Nothing is deleted.
-- Sign in to get 5 playlists and 5 tasks for free.
-- If you subscribed to Pro during the beta, your Pro stays.
 
 ## Free Pro offers {#free-pro-offers}
 

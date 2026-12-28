@@ -5,9 +5,9 @@ title: Dev Notes
 
 # Dev Notes
 
-## **2026/10/23: 3.0 Beta**
+## **2026/10/23: 3.0**
 
-Version 3.0 is out as a Beta on Google Play. Some users may not have access to it yet. It is the biggest update since 2.0, so expect a few rough edges. The [guides](../guides/README.md) follow this version, and the [changelog](../changelogs.md) lists every change.
+Version 3.0 is out on Google Play. It is the biggest update since 2.0. The [guides](../guides/README.md) follow this version, and the [changelog](../changelogs.md) lists every change.
 
 ### Highlights
 
@@ -20,6 +20,6 @@ Version 3.0 is out as a Beta on Google Play. Some users may not have access to i
 - **Privacy choices**: pick a **Telemetry** level (**Default**, **Minimal** or **Off**) and turn on **Non-personalized Ads**. See [Telemetry levels](../guides/settings.md#telemetry).
 - **Settings** are now grouped into pages, so things are easier to find. See [Settings Reference](../guides/settings.md).
 
-## **2024/06/8: 2.0 Beta**
+## **2024/06/8: 2.0**
 
-After 2 years of development (mostly procrastination lol), finally version 2.0 released into the wild. Again, it's still in BETA, meaning there are bugs lurking in the dark waiting to be found. Expect the unexpected.
+After 2 years of development (mostly procrastination lol), finally version 2.0 released into the wild. There are bugs lurking in the dark waiting to be found. Expect the unexpected.

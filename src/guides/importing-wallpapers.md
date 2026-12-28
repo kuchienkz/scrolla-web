@@ -1,7 +1,7 @@
 ---
 icon: file-import
 order: 4
-date: 2026-10-23
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -83,15 +83,17 @@ The Missing Tag Mapping dialog with the New / Alias / Discard options for one ta
 
 ## Duplicate check {#duplicate-check}
 
-When the app asks **Check for duplicates?**, it can compare the new files with your library. It compares the picture content, so it finds copies even if the file names are different.
+When the app asks **Check for duplicates?**, it can compare the new files with your library. It compares the picture content, so it finds copies even if the file names are different. If you pick the same file twice, it is added once.
 
-If it finds duplicates, a list opens. For each pair you can select:
+If it finds look-alikes, a list opens with both pictures side by side, marked **Yours** and **New**. Look closely when it says **Looks the same, but small details may differ**: the new picture can be a variant, for example the same scene with other clothes. For each pair you can select:
 
 - **Keep yours (drop the new one)**: keep the copy that is already in your library.
 - **Keep the new one (replace yours)**: replace the library copy with the new file.
 - **Keep both**: import the new file as an extra copy.
 
 Buttons at the top apply one choice to all pairs: **Keep the ones you have**, **Keep the new ones** or **Keep all**.
+
+If a library copy can't be replaced, the app tells you and adds the new file as an extra copy.
 
 If you discard all new files, the app shows **Nothing added**. Nothing was imported.
 
@@ -104,7 +106,7 @@ The editor opens after every import. It also opens when you edit wallpapers late
 | **Edit tags** | Add or remove tags for this wallpaper. |
 | **Copy from…** | Copy tags from **Other wallpapers** in your library, from the **Clipboard** (tags you copied with **Copy tags** in the image viewer), or from another wallpaper in the same import. |
 | **3D picture** | Show this wallpaper as a 360° panorama. Use it only for equirectangular or panorama images and videos. |
-| **Use custom settings** | Give this wallpaper its own [Wallpaper Settings](wallpaper-settings.md), [Animations](animations.md) and, for videos, [Audio](wallpaper-settings.md#audio). |
+| **Use custom settings** | Give this wallpaper its own [Wallpaper Settings](wallpaper-settings.md), [Animations](animations.md), [Controls](wallpaper-settings.md#wallpaper-controls) and, for videos, [Audio](wallpaper-settings.md#audio). |
 | **Wallpaper scene** | Give this wallpaper its own [scene](scenes.md), for example a clock that shows only with it. Available after the wallpaper is saved. |
 
 ### Edit many wallpapers at once

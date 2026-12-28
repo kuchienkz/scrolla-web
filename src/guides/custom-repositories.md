@@ -1,7 +1,7 @@
 ---
 icon: magnifying-glass
 order: 17
-date: 2026-12-24
+date: 2026-12-28
 category:
   - Guides
 tag:
@@ -98,6 +98,10 @@ Tap a picture to open it. Swipe, or tap the arrows, to go to the next or previou
 The pictures become local wallpapers, with their tags. You can use them in playlists like any other wallpaper.
 
 If cloud transfers are set to **Wi-Fi only** and you are on mobile data, the app asks first.
+
+### Follow your downloads
+
+Open the actions menu at the top of the browser and tap **Downloads**. The newest download is on top. Each one shows how much has arrived and how fast. Cancel one that is waiting, or retry one that failed. The same menu has **Select loaded**, your bookmark and the **Request log**.
 
 ## Add pictures to a playlist directly
 
