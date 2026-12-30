@@ -107,6 +107,10 @@ Video sound is off by default. Turn on **Audio** > **Enabled** in the wallpaper'
 
 They have the **NSFW** tag. Change **Settings** > **Appearance and content** > **Sensitive content**. See [Content Safety Tag](../legals/content-safety-tag.md).
 
+## Google says "Google hasn't verified this app"
+
+You see this when you connect Google Drive, because Google has not reviewed Scrolla yet. Read [what it means, what you allow, and what you can do instead](cloud-storage.md#unverified-app-warning) before you continue.
+
 ## Cloud wallpapers do not download
 
 - Check your network. If **Network for transfers** is **Wi-Fi only**, transfers wait for Wi-Fi.

@@ -32,7 +32,7 @@ Connect your Google Drive to:
 
 1. Go to **Settings** > **Cloud and storage** > **Libraries and sources**.
 2. Tap **Add** (the **+** button), then tap **Google Drive library**.
-3. Tap **Sign in with Google** and sign in. Allow access to Google Drive.
+3. Tap **Sign in with Google** and sign in. Google warns that it [hasn't verified this app](#unverified-app-warning): read what that means, then decide. To continue, allow access to Google Drive.
 4. When you see **Signed in**, tap **Next**. If the browser gets stuck, go back to Scrolla and tap **Try another way**.
 5. Enter the **Folder** in your Drive, for example `scrolla-wp`. If the folder does not exist, the app creates it.
 6. Check the summary and tap **Save**.
@@ -40,6 +40,43 @@ Connect your Google Drive to:
 ::: details 🖼️ Screenshot placeholder: `cloud/01-connect-wizard.png`
 The Connect Cloud Drive wizard on the "Select Cloud Sync Path" step.
 :::
+
+## Unverified app warning
+
+When you connect Google Drive, Google shows a warning: **Google hasn't verified this app**. This is expected at the moment. It is still right to stop and check before you continue.
+
+### Why you see it
+
+Scrolla asks for access to your Google Drive. Google reviews apps that ask for this kind of access, and Scrolla **has not been reviewed yet**. The developer is preparing the app for that review. Until it passes, Google shows this warning. The warning means Google has not checked the app. It does not mean Google found a problem.
+
+Signing in to your Scrolla account is separate and does not ask for access to your Drive.
+
+### What you allow
+
+Google's permission is broad: it lets the app **see, edit, create and delete all of your Google Drive files**. Scrolla needs much less than that:
+
+- It looks for the folder you choose, for example `scrolla-wp`, or creates it. It works with your wallpapers and backups in that folder.
+- It deletes cloud files only for things you do in the app, for example when you delete a cloud wallpaper.
+- Files go directly between your device and your Drive. The developer does not receive them.
+- You enter your password on Google's page, in your browser. Scrolla never sees it. The sign-in key that Google gives the app is stored encrypted on your device.
+
+Google does not enforce the folder limit. It is how the app works, so you have to trust the app on this. See also the [Privacy Policy](../legals/privacy_policy.md).
+
+### If you want to continue
+
+Continue only if you installed Scrolla from Google Play and you just tapped **Sign in with Google** in the app yourself. If the warning appears at any other time, close the page.
+
+1. On the warning, tap **Advanced**.
+2. Tap **Go to** followed by the app's name and **(unsafe)**. Google uses this word for every app it has not verified.
+3. Read the permissions, then allow access.
+
+### If you are not comfortable
+
+You do not need Google Drive to use Scrolla. You can:
+
+- **Skip it.** Keep your wallpapers on your device, and use an [offline ZIP backup](backup-restore.md#offline-backup-zip).
+- **Use a separate Google account** that has no personal files. Scrolla can then only reach that account's Drive.
+- **Remove access later** in your [Google Account settings](https://myaccount.google.com/permissions). The files already in your Drive stay there.
 
 ## Browse cloud wallpapers
 
