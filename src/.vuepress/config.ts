@@ -1,3 +1,4 @@
+import { readFile, rm, writeFile } from "node:fs/promises";
 import { viteBundler } from "@vuepress/bundler-vite";
 import { defineUserConfig } from "vuepress";
 import theme from "./theme.js";
@@ -27,4 +28,19 @@ export default defineUserConfig({
   }),
 
   theme,
+
+  plugins: [
+    {
+      // Browsers are removing XSLT and show a warning on pages that use it.
+      // The theme's sitemap plugin always links a stylesheet, so drop it here.
+      // User plugins run after theme plugins, so the sitemap already exists.
+      name: "sitemap-without-xslt",
+      onGenerated: async (app) => {
+        const sitemap = app.dir.dest("sitemap.xml");
+        const xml = await readFile(sitemap, "utf-8");
+        await writeFile(sitemap, xml.replace(/<\?xml-stylesheet[^>]*\?>\s*/u, ""));
+        await rm(app.dir.dest("sitemap.xsl"), { force: true });
+      },
+    },
+  ],
 });
